@@ -79,7 +79,19 @@
         "runner": "Nicole",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "NICOLE RUBIS AAKRE",
+          "chip_time": "04:22:45",
+          "gun_time": "04:44:37",
+          "overall_place": "19207 of 37235 (category place 3892 of 9717)",
+          "gender_place": "4298 of 9717",
+          "age_group": "F50-54",
+          "age_group_place": "3291 of 5879",
+          "hometown": "United States (city not listed)",
+          "results_url": "https://www.marathon.tokyo/2026/result/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Blair",
@@ -289,7 +301,19 @@
         "runner": "Jenn Merino",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Jenn Marino",
+          "chip_time": "2:33:28.9",
+          "gun_time": "2:33:38.8",
+          "overall_place": "107 of 129",
+          "gender_place": "43 of 70",
+          "age_group": "F5059",
+          "age_group_place": "9 of 13",
+          "hometown": "Erie, CO",
+          "results_url": "https://fltresults.com/overall-results/366",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -810,7 +834,17 @@
         "runner": "Song",
         "placement": null,
         "division": "10k",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Song Bennett",
+          "chip_time": "1:30:20",
+          "overall_place": "11 of 15",
+          "gender_place": "5 of 8 (F)",
+          "age_group": "F60+ (age 60)",
+          "hometown": "Lafayette, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=137163",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -1086,7 +1120,17 @@
         "runner": "Danielle",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Danielle Lyles",
+          "chip_time": "4:31:38",
+          "overall_place": "138 of 162",
+          "gender_place": "72",
+          "age_group": "F40-49",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=133786",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Nick",
@@ -1130,7 +1174,19 @@
         "runner": "Song",
         "placement": "Finisher",
         "division": "Half Marathon",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Song Bennett",
+          "chip_time": "2:55:22.76",
+          "gun_time": "2:56:25.019",
+          "overall_place": "788",
+          "gender_place": "465",
+          "age_group": "F60-64",
+          "age_group_place": "9",
+          "hometown": "Lafayette, CO",
+          "results_url": "https://runsignup.com/Race/Results/157755/",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -1158,7 +1214,18 @@
         "runner": "Scott",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Scott Hungate",
+          "chip_time": "31:04:54",
+          "gun_time": "31:04:54",
+          "overall_place": "132",
+          "gender_place": "98",
+          "age_group": "Male, 57",
+          "hometown": "Charlotte, NC",
+          "results_url": "https://www.opensplittime.org/events/the-bear-100-2026/spread",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Dale",
