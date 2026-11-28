@@ -7,7 +7,16 @@
         "runner": "Nick",
         "placement": "Finished",
         "division": "N/A",
-        "time": ""
+        "time": "",
+        "official": {
+          "official_name": "Nicholas Conlon",
+          "chip_time": "7:26:08",
+          "overall_place": "133",
+          "age_group": "M42",
+          "age_group_place": "95",
+          "results_url": "https://ultrasignup.com/m_results_event.aspx?did=124108&t=1",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -19,13 +28,34 @@
         "runner": "Blair",
         "placement": "17th",
         "division": "age group",
-        "time": "1:32:08"
+        "time": "1:32:08",
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "1:32:08",
+          "gun_time": "1:32:55",
+          "overall_place": "329 of 3818",
+          "gender_place": "214",
+          "age_group": "M45-49",
+          "age_group_place": "17",
+          "results_url": "https://mesamarathon.com/results",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Nicole Rubis",
         "placement": "17th",
         "division": "age group",
-        "time": "1:50:55"
+        "time": "1:50:55",
+        "official": {
+          "official_name": "Nicole Rubis",
+          "chip_time": "1:50:55",
+          "overall_place": "959 of 3818",
+          "gender_place": "368 of 2024",
+          "age_group": "F50-54",
+          "age_group_place": "17 of 148",
+          "results_url": "https://mesamarathon.com/results",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -55,7 +85,19 @@
         "runner": "Blair",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "BLAIR AAKRE",
+          "chip_time": "03:41:42",
+          "gun_time": "03:51:40",
+          "overall_place": "9480 of 37235 (category place 8128 of 27479)",
+          "gender_place": "8705 of 27479",
+          "age_group": "M45-49",
+          "age_group_place": "1726 of 5680",
+          "hometown": "United States (city not listed)",
+          "results_url": "https://www.marathon.tokyo/2026/result/",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -73,13 +115,35 @@
         "runner": "Rafael",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Rafael Daudt",
+          "chip_time": "2:18:25.981",
+          "gun_time": "2:18:38.08",
+          "overall_place": "200 of 366",
+          "gender_place": "118",
+          "age_group": "M50-59",
+          "age_group_place": "20 of 26",
+          "results_url": "https://runsignup.com/Race/Results/155521#resultSetId-638630",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Alina",
         "placement": "1st",
         "division": "age division",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Alina Owczarek",
+          "chip_time": "2:19:11.779",
+          "gun_time": "2:19:35.449",
+          "overall_place": "206 of 366",
+          "gender_place": "86",
+          "age_group": "F60-69",
+          "age_group_place": "1 of 9",
+          "results_url": "https://runsignup.com/Race/Results/155521#resultSetId-638630",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -151,19 +215,45 @@
         "runner": "Nick",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicholas CONLON",
+          "chip_time": "07:33:07",
+          "overall_place": "292",
+          "gender_place": "211",
+          "age_group": "M40-44",
+          "age_group_place": "32",
+          "results_url": "https://live.utmb.world/desertrats/2026",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Lindsey",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Lindsey KNAST",
+          "age_group": "W35-39",
+          "results_url": "https://live.utmb.world/desertrats/2026",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Maddie",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Madeline BURRIS",
+          "chip_time": "01:48:12",
+          "overall_place": "232",
+          "gender_place": "151",
+          "age_group": "W20-34",
+          "age_group_place": "49",
+          "results_url": "https://live.utmb.world/desertrats/2026",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -175,7 +265,19 @@
         "runner": "Tyko",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Tyko Shoji",
+          "chip_time": "1:35:23.38",
+          "gun_time": "1:35:53.18",
+          "overall_place": "102",
+          "gender_place": "87",
+          "age_group": "M3539",
+          "age_group_place": "11",
+          "hometown": "Frederick, CO",
+          "results_url": "https://runsignup.com/Race/Results/80252#resultSetId-642491",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -199,25 +301,61 @@
         "runner": "Nicole",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicole Rubis",
+          "chip_time": "7:03:12",
+          "overall_place": "28 of 39",
+          "gender_place": "5 of 10 (F)",
+          "hometown": "Thornton, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=132009",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Kummi",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Kummi Ka",
+          "chip_time": "7:36:02",
+          "overall_place": "31 of 39",
+          "gender_place": "7 of 10 (F)",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=132009",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Blair",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "6:03:15",
+          "overall_place": "14 of 39",
+          "gender_place": "14 of 29 (M)",
+          "hometown": "Thornton, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=132009",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Dale",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Dale Hawkins",
+          "chip_time": "7:11:30",
+          "overall_place": "30 of 39",
+          "gender_place": "24 of 29 (M)",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=132009",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -241,7 +379,19 @@
         "runner": "Rafael",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Rafael Daudt",
+          "chip_time": "5:16:23.23",
+          "gun_time": "5:17:31.11",
+          "overall_place": "939",
+          "gender_place": "518",
+          "age_group": "M4549",
+          "age_group_place": "36",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/169856?resultSetId=547436",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -253,7 +403,18 @@
         "runner": "Yianna",
         "placement": "2nd female, 6th overall",
         "division": "female",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Yianna Antonopoulos",
+          "chip_time": "2:01:33",
+          "overall_place": "6",
+          "gender_place": "2",
+          "age_group": "F30-39",
+          "age_group_place": "1",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/30928#resultSetId-649907;perpage:100",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -265,7 +426,19 @@
         "runner": "William Cheek",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "William Cheek",
+          "chip_time": "4:45:11.05",
+          "gun_time": "4:45:47.68",
+          "overall_place": "357 of 495",
+          "gender_place": "275",
+          "age_group": "M25-29",
+          "age_group_place": "49 of 61",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/41211/IndividualResult/2026",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -319,7 +492,19 @@
         "runner": "Blair",
         "placement": "1st",
         "division": "age group",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "20:20.24",
+          "gun_time": "20:24.05",
+          "overall_place": "9",
+          "gender_place": "8",
+          "age_group": "M4650",
+          "age_group_place": "1",
+          "hometown": "Thornton, CO",
+          "results_url": "https://runsignup.com/Race/Results/31668",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -331,7 +516,19 @@
         "runner": "Amy Wu",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "AMY WU",
+          "chip_time": "2:59:42",
+          "gun_time": "3:29:47",
+          "overall_place": "6324",
+          "gender_place": "3350",
+          "age_group": "F30-39",
+          "age_group_place": "1383",
+          "hometown": "Erie, CO",
+          "results_url": "https://results2.xacte.com/v2/index.html#/e/2635/athlete/7711",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -361,25 +558,65 @@
         "runner": "Lindsey",
         "placement": "3rd",
         "division": "age group",
-        "time": "39:46"
+        "time": "39:46",
+        "official": {
+          "official_name": "Lindsey Knast",
+          "chip_time": "39:46",
+          "overall_place": "111",
+          "age_group": "F36",
+          "age_group_place": "6",
+          "hometown": "Lafayette, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Yianna",
         "placement": "3rd",
         "division": "age group",
-        "time": "40:51"
+        "time": "40:51",
+        "official": {
+          "official_name": "Yianna Antonopoulos",
+          "chip_time": "40:51",
+          "overall_place": "163",
+          "age_group": "F39",
+          "age_group_place": "3",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Tyko",
         "placement": "23th",
         "division": "age group",
-        "time": "40:42"
+        "time": "40:42",
+        "official": {
+          "official_name": "Tyko Shoji",
+          "chip_time": "40:42",
+          "overall_place": "961",
+          "age_group": "M36",
+          "age_group_place": "28",
+          "hometown": "Frederick, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Blair",
         "placement": null,
         "division": null,
-        "time": "43:22"
+        "time": "43:22",
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "43:22",
+          "overall_place": "1359",
+          "age_group": "M50",
+          "age_group_place": "11",
+          "hometown": "Thornton, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Jake K",
@@ -391,19 +628,49 @@
         "runner": "Bobby",
         "placement": "11th",
         "division": "age group",
-        "time": "44:44"
+        "time": "44:44",
+        "official": {
+          "official_name": "Bobby Lehman",
+          "chip_time": "44:44",
+          "overall_place": "1617",
+          "age_group": "M54",
+          "age_group_place": "12",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Bard",
         "placement": "27th",
         "division": "age group",
-        "time": "45:40"
+        "time": "45:40",
+        "official": {
+          "official_name": "Bardon Higgins",
+          "chip_time": "45:40",
+          "overall_place": "1798",
+          "age_group": "M46",
+          "age_group_place": "29",
+          "hometown": "Boulder, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Fionn",
         "placement": "29th",
         "division": "age group",
-        "time": "49:25"
+        "time": "49:25",
+        "official": {
+          "official_name": "Fionn McLoughlin",
+          "chip_time": "49:27",
+          "overall_place": "2695",
+          "age_group": "M43",
+          "age_group_place": "39",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Nicole",
@@ -415,13 +682,33 @@
         "runner": "Kummi",
         "placement": "9th",
         "division": "age group",
-        "time": "50:06"
+        "time": "50:06",
+        "official": {
+          "official_name": "Kummi Ka",
+          "chip_time": "50:06",
+          "overall_place": "894",
+          "age_group": "F52",
+          "age_group_place": "9",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Rafa",
         "placement": "40th",
         "division": "age group",
-        "time": "52:20"
+        "time": "52:20",
+        "official": {
+          "official_name": "Rafael Daudt",
+          "chip_time": "52:20",
+          "overall_place": "3546",
+          "age_group": "M50",
+          "age_group_place": "44",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Jeff",
@@ -433,7 +720,17 @@
         "runner": "Alina",
         "placement": "9th",
         "division": "age group",
-        "time": "59:06"
+        "time": "59:06",
+        "official": {
+          "official_name": "Alina Owczarek",
+          "chip_time": "59:06",
+          "overall_place": "2487",
+          "age_group": "F62",
+          "age_group_place": "8",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Jenny",
@@ -451,7 +748,17 @@
         "runner": "Dale",
         "placement": null,
         "division": null,
-        "time": "72:01"
+        "time": "72:01",
+        "official": {
+          "official_name": "Dale Hawkins",
+          "chip_time": "1:12:01",
+          "overall_place": "10771",
+          "age_group": "M52",
+          "age_group_place": "129",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-bolderboulder/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Angie",
@@ -481,7 +788,17 @@
         "runner": "Tyko",
         "placement": null,
         "division": null,
-        "time": "3:35:44"
+        "time": "3:35:44",
+        "official": {
+          "official_name": "Tyko Shoji",
+          "chip_time": "3:35:44",
+          "overall_place": "628",
+          "gender_place": "546",
+          "age_group": "M35-39",
+          "age_group_place": "87",
+          "results_url": "https://labs-v2.competitor.com/results/event/77354f63-3571-e711-9418-005056951bf1",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -505,7 +822,17 @@
         "runner": "Blair",
         "placement": null,
         "division": null,
-        "time": "3:29:19"
+        "time": "3:29:19",
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "3:29:19",
+          "overall_place": "102 of 517",
+          "gender_place": "75 of 292",
+          "age_group": "M50-59",
+          "age_group_place": "10 of 42",
+          "results_url": "https://results.laurelt.com/rss/results?race=168126",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -517,13 +844,31 @@
         "runner": "Kummi KA",
         "placement": "2nd AG",
         "division": "Age Group",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Kummi Ka",
+          "chip_time": "13:44:49",
+          "overall_place": "69",
+          "gender_place": "20",
+          "age_group": "F52",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=140856",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Nicole Rubis",
         "placement": "3rd AG",
         "division": "Age Group",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicole Rubis",
+          "chip_time": "13:44:49",
+          "overall_place": "69",
+          "gender_place": "20",
+          "age_group": "F50",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=140856",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -547,7 +892,19 @@
         "runner": "Jenn Marino",
         "placement": "N/A",
         "division": "N/A",
-        "time": "26:39"
+        "time": "26:39",
+        "official": {
+          "official_name": "Jenn Marino",
+          "chip_time": "26:39.2",
+          "gun_time": "27:27.1",
+          "overall_place": "286",
+          "gender_place": "113",
+          "age_group": "F5054",
+          "age_group_place": "14",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/141696",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -559,13 +916,35 @@
         "runner": "Yianna",
         "placement": null,
         "division": "1st in age group",
-        "time": "18:25"
+        "time": "18:25",
+        "official": {
+          "official_name": "Yianna Antonopoulos",
+          "chip_time": "18:27",
+          "gun_time": "18:32",
+          "overall_place": "36",
+          "gender_place": "1 of 97 (F 35-39)",
+          "age_group": "F35-39",
+          "age_group_place": "1 of 97",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.coloradorunnerevents.com/cookie/2026-results-5k/",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Jake",
         "placement": null,
         "division": "4th in age group",
-        "time": "19:05"
+        "time": "19:05",
+        "official": {
+          "official_name": "Jacob Kurzawa",
+          "gun_time": "19:04",
+          "overall_place": "46",
+          "age_group": "M45-49",
+          "age_group_place": "4 of 48",
+          "hometown": "Broomfield, CO",
+          "results_url": "https://www.coloradorunnerevents.com/cookie/2026-results-5k/",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -601,7 +980,15 @@
         "runner": "Alina",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Alina Owczarek",
+          "chip_time": "2:14:14",
+          "gun_time": "2:14:23",
+          "gender_place": "40 of 97",
+          "results_url": "https://my.raceresult.com/416157/results",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -613,13 +1000,29 @@
         "runner": "Nick",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicholas Conlon",
+          "chip_time": "4:21:41",
+          "overall_place": "14 of 20",
+          "gender_place": "M8 (8th man)",
+          "results_url": "https://racegoat.com/events/westminster-trail-races-2027/results?year=2026",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Maddie",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Madeline Burris",
+          "chip_time": "2:11:31",
+          "overall_place": "26 of 28",
+          "gender_place": "F12 (12th woman)",
+          "results_url": "https://racegoat.com/events/westminster-trail-races-2027/results?year=2026",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -667,7 +1070,17 @@
         "runner": "Eliana",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Eliana Van Etten",
+          "chip_time": "4:31:29",
+          "overall_place": "137 of 162",
+          "gender_place": "71",
+          "age_group": "F40-49",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=133786",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Danielle",
@@ -679,13 +1092,33 @@
         "runner": "Nick",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicholas Conlon",
+          "chip_time": "3:27:06",
+          "overall_place": "55 of 162",
+          "gender_place": "31",
+          "age_group": "M40-49",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=133786",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Fionn",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Fionn McLoughlin",
+          "chip_time": "3:38:14",
+          "overall_place": "68 of 162",
+          "gender_place": "35",
+          "age_group": "M40-49",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=133786",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -709,7 +1142,17 @@
         "runner": "Blair",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "28:44:08",
+          "overall_place": "89 of 254",
+          "gender_place": "66",
+          "age_group": "M50-59",
+          "hometown": "Thornton, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=131135",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Scott",
@@ -721,7 +1164,17 @@
         "runner": "Dale",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Dale Hawkins",
+          "chip_time": "35:40:02",
+          "overall_place": "247 of 254",
+          "gender_place": "181",
+          "age_group": "M50-59",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=131135",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -745,7 +1198,19 @@
         "runner": "Jenn Marino",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Jenn Marino",
+          "chip_time": "2:57:04.8",
+          "gun_time": "2:57:18.7",
+          "overall_place": "244 of 262",
+          "gender_place": "109 of 148",
+          "age_group": "F5059",
+          "age_group_place": "6 of 9",
+          "hometown": "Erie, CO",
+          "results_url": "https://fltresults.com/overall-results/373",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -757,7 +1222,18 @@
         "runner": "Nicole Rubis",
         "placement": "4th",
         "division": "age group",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicole Rubis",
+          "chip_time": "24:16",
+          "overall_place": "203 of 3099",
+          "gender_place": "34 / 1726",
+          "age_group": "F5054",
+          "age_group_place": "4 of 105",
+          "hometown": "Thornton, CO",
+          "results_url": "https://results.raceroster.com/v3/events/7z97uu7s5w9bzc3y/race/380775",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -769,7 +1245,17 @@
         "runner": "Jan",
         "placement": "2nd",
         "division": "60\u201369",
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Jan Lobato",
+          "chip_time": "0:31:12.0",
+          "gun_time": "0:31:19.9",
+          "gender_place": "17",
+          "age_group": "F60-69",
+          "age_group_place": "2",
+          "results_url": "https://my.raceresult.com/426905/results",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -781,19 +1267,55 @@
         "runner": "Dale",
         "placement": null,
         "division": null,
-        "time": "2:24:48"
+        "time": "2:24:48",
+        "official": {
+          "official_name": "Dale Hawkins",
+          "chip_time": "2:24:33.3",
+          "gun_time": "2:24:43.67",
+          "overall_place": "134",
+          "gender_place": "80",
+          "age_group": "M5059",
+          "age_group_place": "14",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/72759?resultSetId=736160",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Rafael",
         "placement": null,
         "division": null,
-        "time": "2:24:48"
+        "time": "2:24:48",
+        "official": {
+          "official_name": "Rafael Daudt",
+          "chip_time": "2:24:32.8",
+          "gun_time": "2:24:43.64",
+          "overall_place": "133",
+          "gender_place": "79",
+          "age_group": "M5059",
+          "age_group_place": "13",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/72759?resultSetId=736160",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Tiffanie Turner",
         "placement": null,
         "division": null,
-        "time": "2:28:48"
+        "time": "2:28:48",
+        "official": {
+          "official_name": "Tiffanie Turner",
+          "chip_time": "2:28:33.96",
+          "gun_time": "2:28:48.48",
+          "overall_place": "145",
+          "gender_place": "60",
+          "age_group": "F4049",
+          "age_group_place": "21",
+          "hometown": "Erie, CO",
+          "results_url": "https://runsignup.com/Race/Results/72759?resultSetId=736160",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -805,13 +1327,37 @@
         "runner": "Jake K",
         "placement": null,
         "division": null,
-        "time": "3:58:27"
+        "time": "3:58:27",
+        "official": {
+          "official_name": "Jacob Kurzawa",
+          "chip_time": "3:58:26.22",
+          "gun_time": "3:58:27.01",
+          "overall_place": "28",
+          "gender_place": "24",
+          "age_group": "M4049",
+          "age_group_place": "8",
+          "hometown": "Broomfield, CO",
+          "results_url": "https://runsignup.com/Race/Results/72759",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Tyko",
         "placement": null,
         "division": null,
-        "time": "3:42:57"
+        "time": "3:42:57",
+        "official": {
+          "official_name": "Tyko Shoji",
+          "chip_time": "3:42:57.53",
+          "gun_time": "3:42:57.93",
+          "overall_place": "17",
+          "gender_place": "15",
+          "age_group": "M3039",
+          "age_group_place": "4",
+          "hometown": "Frederick, CO",
+          "results_url": "https://runsignup.com/Race/Results/72759",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -835,7 +1381,18 @@
         "runner": "Jan",
         "placement": "1st AG",
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Jan Lobato",
+          "chip_time": "2:14:15",
+          "overall_place": "47 of 117",
+          "gender_place": "23 of 77",
+          "age_group": "F65-69",
+          "age_group_place": "1 of 2",
+          "hometown": "Erie, CO",
+          "results_url": "https://results.raceroster.com/v3/events/rymbx2f4pv5nfbw7/race/382774",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -847,7 +1404,16 @@
         "runner": "Nick",
         "placement": null,
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Nicholas Conlon",
+          "chip_time": "6:01:29",
+          "overall_place": "28 of 108 finishers",
+          "age_group": "M42",
+          "hometown": "Erie, CO",
+          "results_url": "https://ultrasignup.com/m_results_event.aspx?did=133446&t=1",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -859,7 +1425,18 @@
         "runner": "Jan Lobato",
         "placement": "2nd AG",
         "division": null,
-        "time": null
+        "time": null,
+        "official": {
+          "official_name": "Jan Lobato",
+          "chip_time": "0:30:48.6",
+          "gun_time": "0:30:52.1",
+          "overall_place": "34",
+          "gender_place": "13",
+          "age_group": "F60-69",
+          "age_group_place": "2 of 6",
+          "results_url": "https://my.raceresult.com/431941/results",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -973,19 +1550,52 @@
         "runner": "Kummi KA",
         "placement": "1st AG",
         "division": null,
-        "time": "1:37:00"
+        "time": "1:37:00",
+        "official": {
+          "official_name": "Kummi Ka",
+          "chip_time": "1:37:00",
+          "gun_time": "1:37:18",
+          "overall_place": "82 of 1043",
+          "gender_place": "19 of 597",
+          "age_group": "F50-54",
+          "age_group_place": "1 of 68",
+          "results_url": "https://results.laurelt.com/rbb/results",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Bard Higgins",
         "placement": "4th AG",
         "division": null,
-        "time": "1:26:33"
+        "time": "1:26:33",
+        "official": {
+          "official_name": "Bardon Higgins",
+          "chip_time": "1:26:33",
+          "gun_time": "1:26:39",
+          "overall_place": "26 of 1043",
+          "gender_place": "21 of 442",
+          "age_group": "M45-49",
+          "age_group_place": "4 of 44",
+          "results_url": "https://results.laurelt.com/rbb/results",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Jenny Fisk",
         "placement": null,
         "division": null,
-        "time": "1:55:51"
+        "time": "1:55:51",
+        "official": {
+          "official_name": "Jennifer Fick",
+          "chip_time": "1:55:51",
+          "gun_time": "1:57:15",
+          "overall_place": "338 of 1043",
+          "gender_place": "146 of 597",
+          "age_group": "F50-54",
+          "age_group_place": "19 of 68",
+          "results_url": "https://results.laurelt.com/rbb/results",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
@@ -997,13 +1607,33 @@
         "runner": "Rafael Daudt",
         "placement": null,
         "division": null,
-        "time": "4:37:38"
+        "time": "4:37:38",
+        "official": {
+          "official_name": "Rafael Daudt",
+          "chip_time": "4:37:28",
+          "overall_place": "746 of 1087",
+          "gender_place": "456 of 647",
+          "age_group": "M50-54",
+          "age_group_place": "56 of 74",
+          "results_url": "https://results.laurelt.com/rbb/results",
+          "verified": "2026-11-28"
+        }
       },
       {
         "runner": "Dale Hawkins",
         "placement": null,
         "division": null,
-        "time": "3:36:11"
+        "time": "3:36:11",
+        "official": {
+          "official_name": "Dale Hawkins",
+          "chip_time": "3:36:11",
+          "overall_place": "268 of 1087",
+          "gender_place": "201 of 647",
+          "age_group": "M50-54",
+          "age_group_place": "36 of 74",
+          "results_url": "https://results.laurelt.com/rbb/results",
+          "verified": "2026-11-28"
+        }
       }
     ]
   },
