@@ -30,22 +30,62 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:26f90ea5d483aa21972e8388016636e57a736d4d@milehighrunners.com
-DTSTAMP:20261128T014007Z
-DTSTART;TZID=America/Denver:20261128T070000
-DTEND;TZID=America/Denver:20261128T083000
-SUMMARY:MHR Practice — Fox Dog Coffee Shop
-DESCRIPTION:Weekend social run starting at Fox Dog Coffee Shop. All levels 
- are welcome.\n\nDetails: https://milehighrunners.com/calendar.html
-LOCATION:Fox Dog Coffee Shop\, Fox Dog Coffee Shop
-URL;VALUE=URI:https://maps.app.goo.gl/sSfj22yWRmqwR5N37?g_st=ic
+UID:8a81b975ce40151f256396f60c7ef27af201acf2@milehighrunners.com
+DTSTAMP:20261129T194046Z
+DTSTART;TZID=America/Denver:20261201T052000
+DTEND;TZID=America/Denver:20261201T062000
+SUMMARY:MHR Practice — EMS
+DESCRIPTION:6–10 x (400m / 100m) with a 300m run/walk recovery back to th
+ e starting line. 400m at 5k pace\, 100m at Mile pace. Total: 3\,000m to 5\
+ ,000m of hard work.\n\nDetails: https://milehighrunners.com/calendar.html
+LOCATION:EMS\, EMS
+URL;VALUE=URI:https://maps.app.goo.gl/umJQAvNHZ7ZSdSP76?g_st=ic
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:Running,Practice
 BEGIN:VALARM
 TRIGGER:-PT45M
 ACTION:DISPLAY
-DESCRIPTION:MHR Practice — Fox Dog Coffee Shop in 45 minutes
+DESCRIPTION:MHR Practice — EMS in 45 minutes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90808060d478cab9e47863ecfbefa1b5c3ff5a1e@milehighrunners.com
+DTSTAMP:20261129T194046Z
+DTSTART;TZID=America/Denver:20261203T052000
+DTEND;TZID=America/Denver:20261203T062000
+SUMMARY:MHR Practice — Lehigh Park
+DESCRIPTION:3–6 x 1200m at 10k pace (60–90 sec recovery between interva
+ ls)\, plus 4 x 100m at Mile pace (60 sec recovery between intervals).\n\nD
+ etails: https://milehighrunners.com/calendar.html
+LOCATION:Lehigh Park\, Lehigh Park
+URL;VALUE=URI:https://maps.app.goo.gl/euXcj52w4mF6rUi36?g_st=ic
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:Running,Practice
+BEGIN:VALARM
+TRIGGER:-PT45M
+ACTION:DISPLAY
+DESCRIPTION:MHR Practice — Lehigh Park in 45 minutes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d7bd57e369f2b7ff9364be5fe9af99f5bef1574a@milehighrunners.com
+DTSTAMP:20261129T194046Z
+DTSTART;TZID=America/Denver:20261205T070000
+DTEND;TZID=America/Denver:20261205T083000
+SUMMARY:MHR Practice — Winot Coffee Shop
+DESCRIPTION:Group Social Run – all levels and abilities are welcome to jo
+ in!\n\nDetails: https://milehighrunners.com/calendar.html
+LOCATION:Winot Coffee Shop\, Winot Coffee Shop
+URL;VALUE=URI:https://maps.app.goo.gl/7JzYTpHR1qCiyo4D7?g_st=ic
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:Running,Practice
+BEGIN:VALARM
+TRIGGER:-PT45M
+ACTION:DISPLAY
+DESCRIPTION:MHR Practice — Winot Coffee Shop in 45 minutes
 END:VALARM
 END:VEVENT
 END:VCALENDAR

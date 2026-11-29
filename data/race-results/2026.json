@@ -1781,5 +1781,29 @@
         }
       }
     ]
+  },
+  {
+    "event_name": "Charlotte 5k Turkey Trot",
+    "date": "2026-11-26",
+    "results": [
+      {
+        "runner": "Jake Kurzawa",
+        "placement": "1st AG",
+        "division": "45-49",
+        "time": "20:09"
+      }
+    ]
+  },
+  {
+    "event_name": "Feast and Feathers Trail 5k",
+    "date": "2026-11-28",
+    "results": [
+      {
+        "runner": "Blair Aakre",
+        "placement": "1st AG",
+        "division": null,
+        "time": "21:29"
+      }
+    ]
   }
 ]
