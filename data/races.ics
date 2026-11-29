@@ -5,28 +5,38 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Mile High Runners Race Calendar
 BEGIN:VEVENT
+UID:vail-mountain-winter-uphill-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270131T100000Z
+DTEND:20270131T140000Z
+SUMMARY:Vail Mountain Winter Uphill
+DESCRIPTION:Winter uphill skiing race in Vail
+LOCATION:Vail\, CO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:time-travel-half-marathon5k10k-chattanooga-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270206T090000Z
 DTEND:20270206T130000Z
 SUMMARY:Time Travel Half Marathon/5K/10K - Chattanooga
-DESCRIPTION:Time Travel Half Marathon/5K/10K features multiple distance options including a Kid's Dash (ages 10 and under) and 1 Mile untimed run. All registrations include custom bib\, designer shirt\, and finisher medal. Chip-timing with live results and awards for timed events. Virtual race option available. Early bird pricing available through December 13\, 2026.
+DESCRIPTION:Time Travel Half Marathon/5K/10K is a timed running event offering three distance options (5K\, 10K\, and Half Marathon). Registration includes custom bib\, designer shirt\, and finisher medal. Chip-timing with live results and awards available. Youth pricing available for ages 12 and under ($17 for 5K/10K). Virtual race option also available. Kids' dash for ages 10 and under included.
 LOCATION:Chattanooga\, TN 37406 US
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mountain-ridge-trail-race-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270410T070000Z
 DTEND:20270410T110000Z
 SUMMARY:Mountain Ridge Trail Race
-DESCRIPTION:Mountain Ridge Trail Race takes place on the Douglas County East-West Regional Trail near Highlands Ranch. This gently rolling course features 100% dirt trail and single-track trails with manageable elevation gains and scenic front range views. The race offers four distance options with staggered start times and includes live tracking\, aid stations\, and volunteer opportunities.
+DESCRIPTION:Mountain Ridge Trail Race takes place on the Douglas County East-West Regional Trail near Highlands Ranch with gently rolling terrain offering views of the front range. The course features 100% dirt trail and single-track trails with manageable elevation gains. Multiple distances available: 21 Mile (2\,106 ft elevation gain)\, Half Marathon (1\,345 ft elevation gain)\, 10K (600 ft elevation gain)\, and 5K (374 ft elevation gain). All races feature 90% dirt and 10% bike path terrain.
 LOCATION:Mountain Ridge Middle School\, 10590 Mountain Vista Ridge\, Highlands Ranch\, CO 80126
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aravaipa-colorado-races-canon-city-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270424T080000Z
 DTEND:20270424T120000Z
 SUMMARY:Aravaipa Colorado Races - Canon City
@@ -35,8 +45,18 @@ LOCATION:Canon City\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cheyenne-mountain-trail-race-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270424T080000Z
+DTEND:20270424T120000Z
+SUMMARY:Cheyenne Mountain Trail Race
+DESCRIPTION:Trail race benefiting Achilles Pikes Peak\, a nonprofit supporting athletes with disabilities. Courses feature scenic Front Range trails including grassy meadows and timber stands beneath Cheyenne Mountain. 50K features ~4\,000 feet elevation gain with figure-eight layout. Race includes tech T-shirt\, coffee mug\, and awards for top finishers. Free entry for Achilles athletes with guides.
+LOCATION:Cheyenne Mountain State Park\, 410 JL Ranch Heights\, Colorado Springs\, CO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:the-colorado-marathon-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270502T080000Z
 DTEND:20270502T120000Z
 SUMMARY:The Colorado Marathon
@@ -46,37 +66,37 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hometown-half-marathon5k10k-denver-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270509T070000Z
 DTEND:20270509T110000Z
 SUMMARY:Hometown Half Marathon/5K/10K - Denver
-DESCRIPTION:Family-friendly spring race featuring multiple distances with custom bib\, designer shirt\, and finisher medal. Includes kids dash (1 mile\, ages 10 and under)\, virtual run option\, and age group awards. Youth pricing available for ages 12 and under on 5K/10K. Race day schedule: 5:30-6:45am packet pickup\, 6:55am kids dash\, 7:00am national anthem and race start. Snacks and photos provided at finish line. Organized by Bodies Race Company.
+DESCRIPTION:Family-friendly spring race featuring multiple distance options with custom swag including designer shirt\, finisher medal\, and chip-timing with live results. Includes Kid's Dash (1 mile\, untimed) for ages 10 and under. Virtual participation option available. Youth pricing available for ages 12 and under ($17). Age group awards for 5K/10K/Half Marathon in multiple categories.
 LOCATION:TBD\, Denver\, CO 80202
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colfax-marathon-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270515T080000Z
 DTEND:20270515T120000Z
 SUMMARY:Denver Colfax Marathon
-DESCRIPTION:Denver's largest marathon weekend in the Rocky Mountain region\, featuring multiple race options including Denver's only marathon running through Empower Field at Mile High Stadium\, a half marathon through Denver Zoo\, an urban 10 miler\, marathon relay\, and 5K. Includes race photos\, shirt\, lunch\, drinks\, huge expo\, and post-race party with live music and food.
+DESCRIPTION:Denver's largest marathon weekend in the Rocky Mountain region\, featuring Denver's only marathon running through Empower Field at Mile High Stadium\, a half marathon through Denver Zoo\, Urban 10 Miler\, Marathon Relay (Open\, Corporate\, Government\, and Public School divisions)\, and a 5K. Race weekend includes post-race festival in City Park\, race photos\, shirt\, lunch\, drinks\, and large expo at the stadium.
 LOCATION:TBD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ram-party-trail-runs-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270515T060000Z
 DTEND:20270515T100000Z
 SUMMARY:Ram Party Trail Runs
-DESCRIPTION:Ram Party Trail Runs is a multi-distance trail running event centered around the beautiful Rampart Reservoir in Woodland Park with epic views of Pikes Peak and the front range. Multiple distance options available from 15K to 55 miles with varying elevation gains and stunning Colorado scenery.
+DESCRIPTION:Ram Party Trail Runs offers multiple distance options centered around the beautiful Rampart Reservoir in Woodland Park with scenic views of Pikes Peak and the front range. Race options include a 55-mile loop\, 60K point-to-point\, 50K\, 24K\, and 15K distances with varied elevation gain and elevation loss depending on distance selected.
 LOCATION:Buffalo Lodge Bicycle Resort\, 2 El Paso Blvd\, Colorado Springs\, CO 80904
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aravaipa-colorado-races-buffalo-creek-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270522T080000Z
 DTEND:20270522T120000Z
 SUMMARY:Aravaipa Colorado Races - Buffalo Creek
@@ -86,17 +106,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:north-fork-50-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270522T060000Z
 DTEND:20270522T100000Z
 SUMMARY:North Fork 50
-DESCRIPTION:The North Fork 50 Mile/50K is an ultramarathon in the Colorado mountains southwest of Denver. The course is 100% soft surface\, made up almost entirely of singletrack trails with a few short sections of double track road. Runners will climb through open burn areas from a 1996 fire and wind around towering granite rock formations in the Pike National Forest. A portion of race proceeds goes to the North Fork Volunteer Fire Department\, ProjectPurple.org\, and Conifer's StageDoor Theatre.
+DESCRIPTION:The North Fork 50 Mile/50K is an ultramarathon in the Colorado mountains southwest of Denver. The course is 100% soft surface\, primarily singletrack trails with some double track road. Runners climb through open burn areas from a 1996 fire and wind through ponderosa pines and granite rock formations. 50 Mile: 50 miles\, 6\,425 ft elevation gain\, 6:00 AM start\, 14-hour time limit. 50K: 31.1 miles\, 3\,670 ft elevation gain\, 7:00 AM start\, 13-hour time limit. Race proceeds benefit the North Fork Volunteer Fire Department\, ProjectPurple.org\, and Conifer's StageDoor Theatre.
 LOCATION:Buffalo Creek Clubhouse\, 18050 S Buffalo Creek Rd\, Buffalo Creek\, CO 80470
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aravaipa-colorado-races-brighton-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270605T080000Z
 DTEND:20270605T120000Z
 SUMMARY:Aravaipa Colorado Races - Brighton
@@ -106,17 +126,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:steamboat-marathon-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270606T080000Z
 DTEND:20270606T120000Z
 SUMMARY:Steamboat Marathon
-DESCRIPTION:Road marathon race in Steamboat Springs with Boston Marathon qualifying (BQ) potential
+DESCRIPTION:Road marathon event in Steamboat Springs. Boston Qualifier eligible.
 LOCATION:TBD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-13er-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270606T063000Z
 DTEND:20270606T103000Z
 SUMMARY:Colorado 13er
@@ -126,17 +146,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ring-the-springs-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270619T060000Z
 DTEND:20270619T100000Z
 SUMMARY:Ring the Springs
-DESCRIPTION:Trail running races featuring 100K (64 miles\, 11\,065 ft elevation gain)\, 50K (32.3 miles\, 5\,115 ft elevation gain)\, and 35K (21.5 miles\, 3\,388 ft elevation gain) distances. The course weaves through majestic mountains\, scenic city parks\, and iconic landmarks of Colorado Springs\, starting and finishing at historic Rock Ledge Ranch in Garden of the Gods. Features multiple aid stations\, crew support options\, and live tracking.
+DESCRIPTION:Ring the Springs is a trail running event featuring three distance options (100K\, 50K\, 35K) starting and finishing at Rock Ledge Ranch in Garden of the Gods. The 100K covers 64 miles with 11\,065 feet of elevation gain over 22 hours; the 50K covers 32.3 miles with 5\,115 feet of gain over 12 hours; and the 35K covers 21.5 miles with 3\,388 feet of gain over 10 hours. The course weaves through majestic mountains\, scenic city parks\, and iconic landmarks including North Cheyenne Cañon\, Pike National Forest\, and Mount Rosa at 11\,488 feet.
 LOCATION:Rock Ledge Ranch at Garden of The Gods\, 3105 Gateway Road\, Colorado Springs\, CO 80904
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:vail-hillclimb-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270701T070000Z
 DTEND:20270701T110000Z
 SUMMARY:Vail HillClimb
@@ -146,27 +166,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:hardrock-100-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270709T060000Z
 DTEND:20270709T100000Z
 SUMMARY:Hardrock 100
-DESCRIPTION:100-mile endurance run in the San Juan Mountains of Colorado with 66\,882 feet of total elevation change. Lottery-based entry system with qualifying requirements. 2027 lottery draw scheduled for December 5\, 2026 at 9:00 AM MST.
-LOCATION:Silverton\, Colorado
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:aravaipa-colorado-races-silverton-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
-DTSTART:20270718T080000Z
-DTEND:20270718T120000Z
-SUMMARY:Aravaipa Colorado Races - Silverton
-DESCRIPTION:
+DESCRIPTION:100-mile endurance run with 33\,441 feet of climb and 33\,441 feet of descent for a total elevation change of 66\,882 feet with an average elevation of 11\,186 feet. Low point 7\,680 feet (Ouray) and high point 14\,048 feet (Handies Peak). The 2027 lottery will be held on Saturday\, December 5\, 2026.
 LOCATION:Silverton\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:barr-trail-mountain-race-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270718T080000Z
 DTEND:20270718T120000Z
 SUMMARY:Barr Trail Mountain Race
@@ -175,8 +185,18 @@ LOCATION:441 Manitou Ave\, Suite 100\, Manitou Springs\, CO 80829
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aravaipa-colorado-races-silverton-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270718T080000Z
+DTEND:20270718T120000Z
+SUMMARY:Aravaipa Colorado Races - Silverton
+DESCRIPTION:
+LOCATION:Silverton\, CO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:pikes-peak-ultra-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270724T053000Z
 DTEND:20270724T093000Z
 SUMMARY:Pikes Peak Ultra
@@ -185,18 +205,8 @@ LOCATION:Bear Creek Regional Park\, 21st and Argus Blvd\, Colorado Springs\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:aspen-backcountry-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
-DTSTART:20270731T060000Z
-DTEND:20270731T100000Z
-SUMMARY:Aspen Backcountry
-DESCRIPTION:Three-distance trail running event (50K\, Marathon\, Heavy Half-Marathon) utilizing beautiful dirt trails surrounding Aspen with spectacular views of the Elk Mountains. Features challenging terrain with significant elevation gain. 50K: 30.39 miles\, 5\,512 ft elevation gain. Marathon: 26.35 miles\, 4\,764 ft elevation gain. Limited support race with remote aid stations. Finish line festival includes live music\, food trucks\, and activities hosted by the Rotary Club Duck Derby.
-LOCATION:Rio Grande Park\, Rio Grande Parking\, Aspen\, CO 81611
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:aravaipa-colorado-races-aspen-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270731T080000Z
 DTEND:20270731T120000Z
 SUMMARY:Aravaipa Colorado Races - Aspen
@@ -205,8 +215,18 @@ LOCATION:Aspen\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aspen-backcountry-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270731T060000Z
+DTEND:20270731T100000Z
+SUMMARY:Aspen Backcountry
+DESCRIPTION:Three-distance trail running event (50K\, Marathon\, Heavy Half-Marathon) utilizing beautiful dirt trails surrounding Aspen with spectacular views of the Elk Mountains. Features challenging terrain with significant elevation gain. 50K: 30.39 miles\, 5\,512 ft elevation gain. Marathon: 26.35 miles\, 4\,764 ft elevation gain. Limited support race with remote aid stations. Finish line festival includes live music\, food trucks\, and activities hosted by the Rotary Club Duck Derby.
+LOCATION:Rio Grande Park\, Rio Grande Parking\, Aspen\, CO 81611
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:aravaipa-colorado-races-westminster-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270807T080000Z
 DTEND:20270807T120000Z
 SUMMARY:Aravaipa Colorado Races - Westminster
@@ -215,8 +235,18 @@ LOCATION:Westminster\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:leadville-trail-100-mtb-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270814T060000Z
+DTEND:20270814T100000Z
+SUMMARY:Leadville Trail 100 MTB
+DESCRIPTION:The Life Time Leadville Trail 100 MTB is one of the most prestigious endurance cross-country mountain bike events in the world. Riders tackle 100 miles of high-altitude Rocky Mountain terrain with approximately 12\,000 feet of elevation gain\, reaching a peak elevation of 12\,500 feet at Columbine Mine summit. First held in 1994\, this legendary race is known as the 'Race of All Races' and awards coveted silver and gold belt buckles to finishers.
+LOCATION:135 E 6th Street\, Leadville\, CO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:aravaipa-colorado-races-highlands-ranch-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270814T080000Z
 DTEND:20270814T120000Z
 SUMMARY:Aravaipa Colorado Races - Highlands Ranch
@@ -225,38 +255,28 @@ LOCATION:Highlands Ranch\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:leadville-trail-100-mtb-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
-DTSTART:20270814T060000Z
-DTEND:20270814T100000Z
-SUMMARY:Leadville Trail 100 MTB
-DESCRIPTION:The Life Time Leadville Trail 100 MTB is one of the most prestigious endurance cross-country mountain bike events in the world. Riders tackle a grueling 100-mile course with approximately 12\,000 feet of elevation gain\, starting at 10\,152 feet and reaching a peak elevation of 12\,500 feet at Columbine Mine. The race features steep climbs\, technical descents\, and stunning Rocky Mountain scenery. Finishers can earn the coveted silver or gold beltbuckle with a 12-hour time limit.
-LOCATION:135 E 6th Street\, Leadville\, CO
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:leadville-trail-100-run-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270821T040000Z
 DTEND:20270821T080000Z
 SUMMARY:Leadville Trail 100 Run
-DESCRIPTION:The Life Time Leadville Trail 100 RUN presented by La Sportiva is one of the oldest and most storied endurance running events in the world. This brutal out-and-back ultramarathon covers 100 miles of high-altitude\, extreme Rocky Mountain terrain starting at 10\,200 feet. The course includes steep climbs of Powerline\, high-altitude passes like Sugarloaf\, technical terrain on the Colorado Trail\, and two climbs on Hope Pass (12\,500 feet). The race is limited to a select handful of gritty runners via lottery entry.
+DESCRIPTION:The Life Time Leadville Trail 100 Run presented by La Sportiva is one of the oldest and most storied endurance running events in the world. This brutal 100-mile out-and-back ultramarathon starts at 10\,200 feet\, climbs to 12\,500 feet\, and features over 15\,000 feet of elevation gain. The course includes steep climbs on Powerline\, high-altitude passes like Sugarloaf\, and technical terrain on the Colorado Trail\, with the crux at Hope Pass (12\,500 feet). Minimum age: 18+. Entry fee: $495. Lottery registration: December 1-15\, 2026.
 LOCATION:Corner of 6th St & Harrison\, Leadville\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:telluride-mountain-run-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
-DTSTART:20270828T050000Z
-DTEND:20270828T090000Z
-SUMMARY:Telluride Mountain Run
-DESCRIPTION:Trail running event in Telluride\, Colorado with three distance options: 40 miler\, 24 miler\, and 13 miler
-LOCATION:Telluride\, CO
+UID:rock-hawk-trail-races-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270828T060000Z
+DTEND:20270828T100000Z
+SUMMARY:Rock Hawk Trail Races
+DESCRIPTION:Trail running event held on the gorgeous\, thrilling and rolling trails of Castle Rock's Miller Park & Ridgeline Trail systems. While not overly technical\, these trails will challenge and excite\, as you soak up the amazing views. This is an excellent race for both first-time and veteran trail runners\, and provides a nice test for those who are training for longer summer events.
+LOCATION:Philip S. Miller Park\, 1375 W Plum Creek Pkwy\, Castle Rock\, CO 80109
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aravaipa-colorado-races-castle-rock-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270828T080000Z
 DTEND:20270828T120000Z
 SUMMARY:Aravaipa Colorado Races - Castle Rock
@@ -265,48 +285,38 @@ LOCATION:Castle Rock\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:telluride-mountain-run-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270828T050000Z
+DTEND:20270828T090000Z
+SUMMARY:Telluride Mountain Run
+DESCRIPTION:Trail running event in Telluride\, Colorado with three distance options: 13-mile\, 24-mile\, and 40-mile races.
+LOCATION:Telluride\, CO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:the-grand-traverse-run-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270904T060000Z
 DTEND:20270904T100000Z
 SUMMARY:The Grand Traverse Run
-DESCRIPTION:Point-to-point ultramarathon from Crested Butte to Aspen\, Colorado across the Elk Mountains with over 6\,000 feet of elevation gain. Follows the route of the Grand Traverse Backcountry Ski race. Operated as a fundraising event for Crested Butte Nordic\, a 501(c)(3) recreational non-profit organization. General registration opens December 1\, 2026 at midnight.
+DESCRIPTION:Point-to-point ultramarathon from Crested Butte to Aspen covering 40 miles across the Elk Mountains with over 6\,000 feet of elevation gain. Follows the route of the Grand Traverse Backcountry Ski race. Operated as a fundraising event for Crested Butte Nordic\, a 501(c)(3) recreational non-profit organization. Mandatory gear includes waterproof windshield with hood\, hat or buff\, gloves\, and a Colorado Outdoor Search and Rescue Card (CORSAR).
 LOCATION:Town Park\, Crested Butte\, CO to Ajax Park – 1001 S. Ute Ave\, Aspen\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:golden-harvest-half-marathon-5k10k-denver-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270911T080000Z
 DTEND:20270911T120000Z
 SUMMARY:Golden Harvest Half Marathon & 5K/10K - Denver
-DESCRIPTION:Family-friendly race featuring multiple distance options with custom finisher medals\, designer shirts\, chip timing\, live results\, and awards. Includes kid's dash (1 mile\, untimed\, ages 10 & under) and virtual event options. Youth pricing available for 12 & under ($17). Race day schedule: 6:30-7:45am packet pickup\, 7:55am kids dash\, 8:00am national anthem and race start.
+DESCRIPTION:Family-friendly fun run featuring a custom race shirt\, chip-timed results\, finisher medal\, and awards across multiple age groups. Includes kid's dash (ages 10 and under)\, virtual run option\, and post-race festivities. Registration pricing: $20.83 - $59.10 (youth 5K/10K ages 12 & under: $17). Race day schedule includes packet pickup 6:30-7:45am\, kids dash at 7:55am\, and main race start at 8:00am.
 LOCATION:TBD\, Denver\, CO 80202
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:snow-mountain-ranch-trail-running-festival-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
-DTSTART:20270918T063000Z
-DTEND:20270918T103000Z
-SUMMARY:Snow Mountain Ranch Trail Running Festival
-DESCRIPTION:The 13th annual Snow Mountain Ranch Trail Running Festival features 5 races on wide open Nordic tracks at the YMCA of the Rockies in Granby. Races include a 50K\, 33K\, Half Marathon\, 10K\, and 5K with courses on 100% dirt terrain surrounded by changing colors\, rolling hills\, and picturesque views. Registration closes September 13\, 2027 at 11:59 PM MT.
-LOCATION:1101 County Rd 53\, Granby\, CO 80446
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:pikes-peak-marathon-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
-DTSTART:20270918T070000Z
-DTEND:20270918T110000Z
-SUMMARY:Pikes Peak Marathon
-DESCRIPTION:A grueling 13.3 mile trail race from downtown Manitou Springs to the 14\,115 foot summit of Pikes Peak via the historic Barr Trail. Features a vertical climb of 7\,800 feet with an average 11% grade\, winding through pine and aspen forests before climbing above tree line into alpine views. Registration opens March 1\, 2027 at 5:00 AM MST with tiered pricing starting at $175.
-LOCATION:441 Manitou Ave\, Suite 100\, Manitou Springs\, CO 80829
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:aravaipa-colorado-races-granby-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270918T080000Z
 DTEND:20270918T120000Z
 SUMMARY:Aravaipa Colorado Races - Granby
@@ -315,8 +325,28 @@ LOCATION:Granby\, CO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:pikes-peak-marathon-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270918T070000Z
+DTEND:20270918T110000Z
+SUMMARY:Pikes Peak Marathon
+DESCRIPTION:A grueling 13.3 mile trail race from downtown Manitou Springs to the 14\,115 foot summit of Pikes Peak via the historic Barr Trail. Features a vertical climb of 7\,800 feet with an average 11% grade\, winding through pine and aspen forests before climbing above tree line into alpine views. Registration opens March 1\, 2027 at 5:00 AM MST with tiered pricing starting at $175.
+LOCATION:441 Manitou Ave\, Suite 100\, Manitou Springs\, CO 80829
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:snow-mountain-ranch-trail-running-festival-2027@milehighrunners.com
+DTSTAMP:20261129T000000Z
+DTSTART:20270918T063000Z
+DTEND:20270918T103000Z
+SUMMARY:Snow Mountain Ranch Trail Running Festival
+DESCRIPTION:The 13th annual Snow Mountain Ranch Trail Running Festival features 5 races on wide open Nordic tracks at YMCA of the Rockies. All courses are 100% dirt terrain with scenic views of rolling hills and changing colors. Event includes staggered start times for all distances\, with aid stations throughout each course. Race shirts guaranteed if ordered by 8/15. Registration closes Monday\, September 13\, 2027 at 11:59 PM MT.
+LOCATION:1101 County Rd 53\, Granby\, CO 80446
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:boulderthon-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20270926T080000Z
 DTEND:20270926T120000Z
 SUMMARY:Boulderthon
@@ -326,7 +356,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aravaipa-colorado-races-lakewood-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20271002T080000Z
 DTEND:20271002T120000Z
 SUMMARY:Aravaipa Colorado Races - Lakewood
@@ -336,7 +366,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-marathon-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20271002T070000Z
 DTEND:20271002T110000Z
 SUMMARY:Colorado Springs Marathon
@@ -346,7 +376,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aravaipa-colorado-races-colorado-springs-2027@milehighrunners.com
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART:20271016T080000Z
 DTEND:20271016T120000Z
 SUMMARY:Aravaipa Colorado Races - Colorado Springs
