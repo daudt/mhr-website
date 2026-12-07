@@ -1837,43 +1837,106 @@
         "runner": "Blair Aakre",
         "placement": null,
         "division": null,
-        "time": "21:04"
+        "time": "21:04",
+        "official": {
+          "official_name": "Blair Aakre",
+          "chip_time": "21:03",
+          "overall_place": "24 in Race 2",
+          "age_group": "M50",
+          "hometown": "Thornton, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Bard Higgins",
         "placement": null,
         "division": null,
-        "time": "22:07"
+        "time": "22:07",
+        "official": {
+          "official_name": "Bardon Higgins",
+          "chip_time": "21:57",
+          "overall_place": "22 in Race 3",
+          "age_group": "M47",
+          "hometown": "Boulder, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Nick Conlon",
         "placement": null,
         "division": null,
-        "time": "24:06"
+        "time": "24:06",
+        "official": {
+          "official_name": "Nicholas Conlon",
+          "chip_time": "24:10",
+          "overall_place": "11 in Race 7",
+          "age_group": "M43",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Nicole Rubis",
         "placement": null,
         "division": null,
-        "time": "24:16"
+        "time": "24:16",
+        "official": {
+          "official_name": "Nicole Rubis",
+          "chip_time": "24:14",
+          "overall_place": "14 in Race 5",
+          "age_group": "F50",
+          "hometown": "Thornton, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Fionn Mcloughlin",
         "placement": null,
         "division": null,
-        "time": "25:05"
+        "time": "25:05",
+        "official": {
+          "official_name": "Fionn Mcloughlin",
+          "chip_time": "25:00",
+          "overall_place": "49 in Race 5",
+          "age_group": "M44",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Jenny Fick",
         "placement": null,
         "division": null,
-        "time": "27:27"
+        "time": "27:27",
+        "official": {
+          "official_name": "Jennifer Fick",
+          "chip_time": "27:16",
+          "overall_place": "9 in Race 10",
+          "age_group": "F53",
+          "hometown": "Boulder, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Warren Fernandes",
         "placement": null,
         "division": null,
-        "time": "28:40"
+        "time": "28:40",
+        "official": {
+          "official_name": "Warren Fernandes",
+          "chip_time": "28:25",
+          "overall_place": "14 in Race 13",
+          "age_group": "M40",
+          "hometown": "Erie, CO",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-07"
+        }
       },
       {
         "runner": "Maddie",
@@ -1891,7 +1954,17 @@
         "runner": "Scott Hungate",
         "placement": null,
         "division": null,
-        "time": "7:16:00"
+        "time": "7:16:00",
+        "official": {
+          "official_name": "Scott Hungate",
+          "chip_time": "7:16:17",
+          "overall_place": "25 of 93",
+          "gender_place": "21",
+          "age_group": "M50-59",
+          "hometown": "Charlotte, NC",
+          "results_url": "https://ultrasignup.com/results_event.aspx?did=128772",
+          "verified": "2026-12-07"
+        }
       }
     ]
   },
