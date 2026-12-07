@@ -1828,5 +1828,107 @@
         }
       }
     ]
+  },
+  {
+    "event_name": "Colder Bolder (Boulder)",
+    "date": "2026-12-05",
+    "results": [
+      {
+        "runner": "Blair Aakre",
+        "placement": null,
+        "division": null,
+        "time": "21:04"
+      },
+      {
+        "runner": "Bard Higgins",
+        "placement": null,
+        "division": null,
+        "time": "22:07"
+      },
+      {
+        "runner": "Nick Conlon",
+        "placement": null,
+        "division": null,
+        "time": "24:06"
+      },
+      {
+        "runner": "Nicole Rubis",
+        "placement": null,
+        "division": null,
+        "time": "24:16"
+      },
+      {
+        "runner": "Fionn Mcloughlin",
+        "placement": null,
+        "division": null,
+        "time": "25:05"
+      },
+      {
+        "runner": "Jenny Fick",
+        "placement": null,
+        "division": null,
+        "time": "27:27"
+      },
+      {
+        "runner": "Warren Fernandes",
+        "placement": null,
+        "division": null,
+        "time": "28:40"
+      },
+      {
+        "runner": "Maddie",
+        "placement": null,
+        "division": null,
+        "time": "59:26"
+      }
+    ]
+  },
+  {
+    "event_name": "HAROC 50k (North Carolina)",
+    "date": "2026-12-05",
+    "results": [
+      {
+        "runner": "Scott Hungate",
+        "placement": null,
+        "division": null,
+        "time": "7:16:00"
+      }
+    ]
+  },
+  {
+    "event_name": "Ugly Sweater 5k (Longmont)",
+    "date": "2026-12-05",
+    "results": [
+      {
+        "runner": "Tyko Shoji",
+        "placement": null,
+        "division": null,
+        "time": "22:11"
+      },
+      {
+        "runner": "Rafael Daudt",
+        "placement": null,
+        "division": null,
+        "time": "25:14"
+      },
+      {
+        "runner": "Kummi KA",
+        "placement": null,
+        "division": null,
+        "time": "25:34"
+      },
+      {
+        "runner": "Dale Hawkins",
+        "placement": null,
+        "division": null,
+        "time": "25:34"
+      },
+      {
+        "runner": "Jenn Marino",
+        "placement": null,
+        "division": null,
+        "time": "47:25"
+      }
+    ]
   }
 ]

@@ -1,41 +1,41 @@
 [
   {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "time": "5:20 AM",
     "location": {
       "name": "EMS",
       "address": "EMS",
-      "map_link": "https://maps.app.goo.gl/umJQAvNHZ7ZSdSP76?g_st=ic"
+      "map_link": "https://maps.app.goo.gl/efszv9tuBjdx9nht8?g_st=ic"
     },
-    "location_link": "https://maps.app.goo.gl/umJQAvNHZ7ZSdSP76?g_st=ic",
-    "description": "6\u201310 x (400m / 100m) with a 300m run/walk recovery back to the starting line. 400m at 5k pace, 100m at Mile pace. Total: 3,000m to 5,000m of hard work.",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+EMS&dates=20261201T122000Z%2F20261201T132000Z&details=6%E2%80%9310+x+%28400m+%2F+100m%29+with+a+300m+run%2Fwalk+recovery+back+to+the+starting+line.+400m+at+5k+pace%2C+100m+at+Mile+pace.+Total%3A+3%2C000m+to+5%2C000m+of+hard+work.&location=EMS",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjAxVDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTEyOVQxOTQwNDZaDQpEVFNUQVJUOjIwMjYxMjAxVDEyMjAwMFoNCkRURU5EOjIwMjYxMjAxVDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IEVNUw0KREVTQ1JJUFRJT046NuKAkzEwIHggKDQwMG0gLyAxMDBtKSB3aXRoIGEgMzAwbSBydW4vd2FsayByZWNvdmVyeSBiYWNrIHRvIHRoZSBzdGFydGluZyBsaW5lLiA0MDBtIGF0IDVrIHBhY2VcLCAxMDBtIGF0IE1pbGUgcGFjZS4gVG90YWw6IDNcLDAwMG0gdG8gNVwsMDAwbSBvZiBoYXJkIHdvcmsuDQpMT0NBVElPTjpFTVMNClNUQVRVUzpDT05GSVJNRUQNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
+    "location_link": "https://maps.app.goo.gl/efszv9tuBjdx9nht8?g_st=ic",
+    "description": "Warm-up, drills, and strides. Workout: 6\u201310 x 200m at 3k\u20135k pace (200m easy jog/walk recovery). Easy cool-down.",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+EMS&dates=20261208T122000Z%2F20261208T132000Z&details=Warm-up%2C+drills%2C+and+strides.+Workout%3A+6%E2%80%9310+x+200m+at+3k%E2%80%935k+pace+%28200m+easy+jog%2Fwalk+recovery%29.+Easy+cool-down.&location=EMS",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjA4VDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIwN1QxODQyMDdaDQpEVFNUQVJUOjIwMjYxMjA4VDEyMjAwMFoNCkRURU5EOjIwMjYxMjA4VDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IEVNUw0KREVTQ1JJUFRJT046V2FybS11cFwsIGRyaWxsc1wsIGFuZCBzdHJpZGVzLiBXb3Jrb3V0OiA24oCTMTAgeCAyMDBtIGF0IDNr4oCTNWsgcGFjZSAoMjAwbSBlYXN5IGpvZy93YWxrIHJlY292ZXJ5KS4gRWFzeSBjb29sLWRvd24uDQpMT0NBVElPTjpFTVMNClNUQVRVUzpDT05GSVJNRUQNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
   },
   {
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "time": "5:20 AM",
     "location": {
       "name": "Lehigh Park",
       "address": "Lehigh Park",
-      "map_link": "https://maps.app.goo.gl/euXcj52w4mF6rUi36?g_st=ic"
+      "map_link": "https://maps.app.goo.gl/KsXZE73sSyNgGqJBA?g_st=ic"
     },
-    "location_link": "https://maps.app.goo.gl/euXcj52w4mF6rUi36?g_st=ic",
-    "description": "3\u20136 x 1200m at 10k pace (60\u201390 sec recovery between intervals), plus 4 x 100m at Mile pace (60 sec recovery between intervals).",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Lehigh+Park&dates=20261203T122000Z%2F20261203T132000Z&details=3%E2%80%936+x+1200m+at+10k+pace+%2860%E2%80%9390+sec+recovery+between+intervals%29%2C+plus+4+x+100m+at+Mile+pace+%2860+sec+recovery+between+intervals%29.&location=Lehigh+Park",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjAzVDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTEyOVQxOTQwNDZaDQpEVFNUQVJUOjIwMjYxMjAzVDEyMjAwMFoNCkRURU5EOjIwMjYxMjAzVDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IExlaGlnaCBQYXJrDQpERVNDUklQVElPTjoz4oCTNiB4IDEyMDBtIGF0IDEwayBwYWNlICg2MOKAkzkwIHNlYyByZWNvdmVyeSBiZXR3ZWVuIGludGVydmFscylcLCBwbHVzIDQgeCAxMDBtIGF0IE1pbGUgcGFjZSAoNjAgc2VjIHJlY292ZXJ5IGJldHdlZW4gaW50ZXJ2YWxzKS4NCkxPQ0FUSU9OOkxlaGlnaCBQYXJrDQpTVEFUVVM6Q09ORklSTUVEDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFS"
+    "location_link": "https://maps.app.goo.gl/KsXZE73sSyNgGqJBA?g_st=ic",
+    "description": "Warm-up, drills, and strides. Workout: 3\u20135 x 1200m at 10k\u20131/2 marathon pace (60\u201390 sec recovery between intervals).",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Lehigh+Park&dates=20261210T122000Z%2F20261210T132000Z&details=Warm-up%2C+drills%2C+and+strides.+Workout%3A+3%E2%80%935+x+1200m+at+10k%E2%80%931%2F2+marathon+pace+%2860%E2%80%9390+sec+recovery+between+intervals%29.&location=Lehigh+Park",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjEwVDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIwN1QxODQyMDdaDQpEVFNUQVJUOjIwMjYxMjEwVDEyMjAwMFoNCkRURU5EOjIwMjYxMjEwVDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IExlaGlnaCBQYXJrDQpERVNDUklQVElPTjpXYXJtLXVwXCwgZHJpbGxzXCwgYW5kIHN0cmlkZXMuIFdvcmtvdXQ6IDPigJM1IHggMTIwMG0gYXQgMTBr4oCTMS8yIG1hcmF0aG9uIHBhY2UgKDYw4oCTOTAgc2VjIHJlY292ZXJ5IGJldHdlZW4gaW50ZXJ2YWxzKS4NCkxPQ0FUSU9OOkxlaGlnaCBQYXJrDQpTVEFUVVM6Q09ORklSTUVEDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFS"
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": "7:00 AM",
     "location": {
-      "name": "Winot Coffee Shop",
-      "address": "Winot Coffee Shop",
-      "map_link": "https://maps.app.goo.gl/7JzYTpHR1qCiyo4D7?g_st=ic"
+      "name": "Flagg Park",
+      "address": "Flagg Park",
+      "map_link": "https://maps.app.goo.gl/zXQmwSFNLmCG4NXH9?g_st=ic"
     },
-    "location_link": "https://maps.app.goo.gl/7JzYTpHR1qCiyo4D7?g_st=ic",
-    "description": "Group Social Run \u2013 all levels and abilities are welcome to join!",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Winot+Coffee+Shop&dates=20261205T140000Z%2F20261205T150000Z&details=Group+Social+Run+%E2%80%93+all+levels+and+abilities+are+welcome+to+join%21&location=Winot+Coffee+Shop",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjA1VDE0MDAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTEyOVQxOTQwNDZaDQpEVFNUQVJUOjIwMjYxMjA1VDE0MDAwMFoNCkRURU5EOjIwMjYxMjA1VDE1MDAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IFdpbm90IENvZmZlZSBTaG9wDQpERVNDUklQVElPTjpHcm91cCBTb2NpYWwgUnVuIOKAkyBhbGwgbGV2ZWxzIGFuZCBhYmlsaXRpZXMgYXJlIHdlbGNvbWUgdG8gam9pbiENCkxPQ0FUSU9OOldpbm90IENvZmZlZSBTaG9wDQpTVEFUVVM6Q09ORklSTUVEDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFS"
+    "location_link": "https://maps.app.goo.gl/zXQmwSFNLmCG4NXH9?g_st=ic",
+    "description": "Weekly social run, followed by coffee and socializing.",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Flagg+Park&dates=20261212T140000Z%2F20261212T150000Z&details=Weekly+social+run%2C+followed+by+coffee+and+socializing.&location=Flagg+Park",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjEyVDE0MDAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIwN1QxODQyMDdaDQpEVFNUQVJUOjIwMjYxMjEyVDE0MDAwMFoNCkRURU5EOjIwMjYxMjEyVDE1MDAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IEZsYWdnIFBhcmsNCkRFU0NSSVBUSU9OOldlZWtseSBzb2NpYWwgcnVuXCwgZm9sbG93ZWQgYnkgY29mZmVlIGFuZCBzb2NpYWxpemluZy4NCkxPQ0FUSU9OOkZsYWdnIFBhcmsNClNUQVRVUzpDT05GSVJNRUQNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
   }
 ]
