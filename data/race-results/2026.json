@@ -1942,7 +1942,16 @@
         "runner": "Maddie",
         "placement": null,
         "division": null,
-        "time": "59:26"
+        "time": "59:26",
+        "official": {
+          "official_name": "Madeline Burris",
+          "chip_time": "1:02:00",
+          "overall_place": "863 of 3121 (Race 14 place; the 3121 is the total across all waves)",
+          "age_group": "F34",
+          "hometown": "Erie, Colorado",
+          "results_url": "https://www.bolderboulder.com/races/2026-colderbolder/",
+          "verified": "2026-12-09"
+        }
       }
     ]
   },
