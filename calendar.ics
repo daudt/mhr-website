@@ -30,36 +30,38 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dd8066ba5cde3f2a9265bb500d342c45627dc244@milehighrunners.com
-DTSTAMP:20261207T184207Z
-DTSTART;TZID=America/Denver:20261208T052000
-DTEND;TZID=America/Denver:20261208T062000
-SUMMARY:MHR Practice — EMS
-DESCRIPTION:Warm-up\, drills\, and strides. Workout: 6–10 x 200m at 3k–
- 5k pace (200m easy jog/walk recovery). Easy cool-down.\n\nDetails: https:/
- /milehighrunners.com/calendar.html
-LOCATION:EMS\, EMS
-URL;VALUE=URI:https://maps.app.goo.gl/efszv9tuBjdx9nht8?g_st=ic
+UID:27fa2b3711545c3b8b10dc8af6bb4d6a011eb247@milehighrunners.com
+DTSTAMP:20261213T205544Z
+DTSTART;TZID=America/Denver:20261215T052000
+DTEND;TZID=America/Denver:20261215T062000
+SUMMARY:MHR Practice — Erie Middle School
+DESCRIPTION:2-mile easy warmup plus drills and strides\; 5 x 3 minutes at 9
+ 0–95% of max heart rate (or mile pace) with 2–3 minutes recovery betwe
+ en intervals\; 1/2-mile easy cooldown.\n\nDetails: https://milehighrunners
+ .com/calendar.html
+LOCATION:Erie Middle School\, Erie Middle School
+URL;VALUE=URI:https://maps.app.goo.gl/Bw6xQq9uDV5qBn5v7?g_st=ic
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:Running,Practice
 BEGIN:VALARM
 TRIGGER:-PT45M
 ACTION:DISPLAY
-DESCRIPTION:MHR Practice — EMS in 45 minutes
+DESCRIPTION:MHR Practice — Erie Middle School in 45 minutes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:04b6bf1893b1fc5198fc650823a18bfcb13110fc@milehighrunners.com
-DTSTAMP:20261207T184207Z
-DTSTART;TZID=America/Denver:20261210T052000
-DTEND;TZID=America/Denver:20261210T062000
+UID:d5afd6df9f6cdb961e54937b9e8d75220600d6ce@milehighrunners.com
+DTSTAMP:20261213T205544Z
+DTSTART;TZID=America/Denver:20261217T052000
+DTEND;TZID=America/Denver:20261217T062000
 SUMMARY:MHR Practice — Lehigh Park
-DESCRIPTION:Warm-up\, drills\, and strides. Workout: 3–5 x 1200m at 10k
- –1/2 marathon pace (60–90 sec recovery between intervals).\n\nDetails:
-  https://milehighrunners.com/calendar.html
+DESCRIPTION:Warmup plus drills and strides\; 4–6 x 800m/200m at 10k/5k pa
+ ce with 90–120 seconds recovery\; 4 x 100m at slightly faster than mile 
+ pace with 60–90 seconds recovery.\n\nDetails: https://milehighrunners.co
+ m/calendar.html
 LOCATION:Lehigh Park\, Lehigh Park
-URL;VALUE=URI:https://maps.app.goo.gl/KsXZE73sSyNgGqJBA?g_st=ic
+URL;VALUE=URI:https://maps.app.goo.gl/nVRyDJMXAARZESyU9?g_st=ic
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:Running,Practice
@@ -70,22 +72,22 @@ DESCRIPTION:MHR Practice — Lehigh Park in 45 minutes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fa83223a66573facd9b3c0811d1cb464d0d32a4e@milehighrunners.com
-DTSTAMP:20261207T184207Z
-DTSTART;TZID=America/Denver:20261212T070000
-DTEND;TZID=America/Denver:20261212T083000
-SUMMARY:MHR Practice — Flagg Park
-DESCRIPTION:Weekly social run\, followed by coffee and socializing.\n\nDeta
- ils: https://milehighrunners.com/calendar.html
-LOCATION:Flagg Park\, Flagg Park
-URL;VALUE=URI:https://maps.app.goo.gl/zXQmwSFNLmCG4NXH9?g_st=ic
+UID:7d082ce5a81b2aa6b8ffd8e185c3faa70000a532@milehighrunners.com
+DTSTAMP:20261213T205544Z
+DTSTART;TZID=America/Denver:20261219T070000
+DTEND;TZID=America/Denver:20261219T083000
+SUMMARY:MHR Practice — Rock Creek Public Trailhead
+DESCRIPTION:Group social run. All levels and abilities are welcome—the mo
+ re the merrier!\n\nDetails: https://milehighrunners.com/calendar.html
+LOCATION:Rock Creek Public Trailhead\, Rock Creek Public Trailhead
+URL;VALUE=URI:https://maps.app.goo.gl/5gPbhUk7xYoqctMY8?g_st=ic
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:Running,Practice
 BEGIN:VALARM
 TRIGGER:-PT45M
 ACTION:DISPLAY
-DESCRIPTION:MHR Practice — Flagg Park in 45 minutes
+DESCRIPTION:MHR Practice — Rock Creek Public Trailhead in 45 minutes
 END:VALARM
 END:VEVENT
 END:VCALENDAR
