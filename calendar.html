@@ -94,6 +94,7 @@
                             <i class="fab fa-apple"></i> Apple Calendar
                         </a>
                         <a href="https://calendar.google.com/calendar/r?cid=webcal://milehighrunners.com/calendar.ics"
+                            data-feed-url="https://milehighrunners.com/calendar.ics"
                             target="_blank" rel="noopener" class="subscribe-btn google-btn"
                             title="Subscribe with Google Calendar">
                             <i class="fab fa-google"></i> Google Calendar
@@ -126,6 +127,10 @@
                             refreshes subscribed calendars on its own schedule &mdash; usually within a day,
                             and it cannot be forced. Same-day changes may not reach you in time, so please
                             keep an eye on our email and Facebook for last-minute cancellations.</li>
+                        <li><strong>Android:</strong> tap <em>Google Calendar</em> above and confirm in the
+                            Calendar app. If it doesn't add the calendar, tap <em>Copy feed URL</em>, open
+                            <a href="https://calendar.google.com/" target="_blank" rel="noopener">calendar.google.com</a>
+                            in your browser, and add it under <em>Other calendars &rarr; + &rarr; From URL</em>.</li>
                         <li><strong>Outlook:</strong> choose <em>Add calendar &rarr; Subscribe from web</em>
                             and paste the address.</li>
                     </ul>
@@ -174,6 +179,7 @@
     </footer>
 
     <script src="main.js"></script>
+    <script src="lib/google-calendar-link.js"></script>
     <script>
         // Copy the calendar feed URL to the clipboard
         (function setupCopyFeedUrl() {
