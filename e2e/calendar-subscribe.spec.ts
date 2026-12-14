@@ -84,3 +84,22 @@ test.describe('Races subscribe bar', () => {
     expect(href).not.toContain('%3A%2F%2F');
   });
 });
+
+test.describe('Google subscribe link on Android', () => {
+  // The Google Calendar app base64-decodes cid, so Android gets the base64 of
+  // the webcal:// URL instead of the URL itself (lib/google-calendar-link.js).
+  test.use({
+    userAgent: 'Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0 Mobile Safari/537.36',
+  });
+
+  for (const [page_, feed] of [['/calendar.html', 'webcal://milehighrunners.com/calendar.ics'],
+    ['/races.html', 'webcal://milehighrunners.com/data/races.ics']] as const) {
+    test(`uses a base64 cid on ${page_}`, async ({ page }) => {
+      await page.goto(page_);
+      const href = await page.locator('a.google-btn').first().getAttribute('href');
+      const cid = new URL(href ?? '').searchParams.get('cid') ?? '';
+      expect(cid).not.toContain('webcal');
+      expect(Buffer.from(cid, 'base64').toString('utf8')).toBe(feed);
+    });
+  }
+});
