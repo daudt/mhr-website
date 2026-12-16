@@ -12,7 +12,36 @@ on:
   workflow_dispatch:
 
 jobs:
+  # Pull requests build on a GitHub-hosted runner and push nothing. This repo
+  # is public: pull request code (the Dockerfile's RUN steps, npm scripts) must
+  # not run on the in-cluster runner, whose pod holds ARGOCD_REPO_TOKEN and
+  # sits on the cluster network.
+  #
+  # This only keeps honest pull requests off the cluster. A pull request from a
+  # fork can edit this file and ask for the in-cluster runner itself; what
+  # stops that is the repository setting that makes every outside contributor's
+  # workflow run wait for approval (Settings > Actions > General). Keep it on,
+  # and read a fork's workflow changes before approving a run.
+  pr-build:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
+
+    - name: Build (no push)
+      uses: docker/build-push-action@ca052bb54ab0790a636c9b5f226502c73d547a25 # v5
+      with:
+        context: ./mhr-gallery
+        push: false
+
   build:
+    if: github.event_name != 'pull_request'
     runs-on: mhr-website-runner
 
     steps:
@@ -40,7 +69,6 @@ jobs:
     # arc-runner-set chart (apps/arc-runner-set in the argocd repo) — it is NOT a
     # GitHub Actions secret, so it is referenced as a plain shell variable here.
     - name: Update ArgoCD manifest
-      if: github.event_name != 'pull_request'
       run: |
         git clone https://x-access-token:${ARGOCD_REPO_TOKEN}@github.com/daudt/argocd.git /tmp/argocd
         cd /tmp/argocd
