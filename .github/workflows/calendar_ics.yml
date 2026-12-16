@@ -8,7 +8,7 @@ on:
 
 jobs:
   update-calendar-ics:
-    runs-on: mhr-website-runner
+    runs-on: ubuntu-latest
     permissions:
       contents: write
 
