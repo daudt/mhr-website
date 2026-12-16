@@ -1,32 +1,33 @@
 name: MHR Gallery Docker Build
 
+# Checks that the gallery image still builds. It pushes nothing.
+#
+# This repo is public, so it has no runner inside the cluster: a pull request
+# from a fork could ask for one and run its code next to the cluster's
+# credentials. The image that actually gets deployed is built by the private
+# daudt/argocd repo (.github/workflows/mhr-gallery-image.yml), which watches
+# this repo's main branch for changes under mhr-gallery/ and builds them
+# within the hour.
+
 on:
   push:
     branches: [ "main" ]
     paths:
       - 'mhr-gallery/**'
+      - '.github/workflows/mhr-gallery-docker.yml'
   pull_request:
     branches: [ "main" ]
     paths:
       - 'mhr-gallery/**'
+      - '.github/workflows/mhr-gallery-docker.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
-  # Pull requests build on a GitHub-hosted runner and push nothing. This repo
-  # is public: pull request code (the Dockerfile's RUN steps, npm scripts) must
-  # not run on the in-cluster runner, whose pod holds ARGOCD_REPO_TOKEN and
-  # sits on the cluster network.
-  #
-  # This only keeps honest pull requests off the cluster. A pull request from a
-  # fork can edit this file and ask for the in-cluster runner itself; what
-  # stops that is the repository setting that makes every outside contributor's
-  # workflow run wait for approval (Settings > Actions > General). Keep it on,
-  # and read a fork's workflow changes before approving a run.
-  pr-build:
-    if: github.event_name == 'pull_request'
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
 
     steps:
     - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -39,42 +40,3 @@ jobs:
       with:
         context: ./mhr-gallery
         push: false
-
-  build:
-    if: github.event_name != 'pull_request'
-    runs-on: mhr-website-runner
-
-    steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-
-    - name: Set up Docker Buildx
-      uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
-      with:
-        driver: kubernetes
-        buildkitd-config-inline: |
-          [registry."registry.local-registry.svc.cluster.local:5000"]
-            http = true
-            insecure = true
-
-    - name: Build and push
-      uses: docker/build-push-action@ca052bb54ab0790a636c9b5f226502c73d547a25 # v5
-      with:
-        context: ./mhr-gallery
-        push: true
-        tags: |
-          registry.local-registry.svc.cluster.local:5000/mhr-gallery:${{ github.sha }}
-          registry.local-registry.svc.cluster.local:5000/mhr-gallery:latest
-
-    # ARGOCD_REPO_TOKEN is injected into the self-hosted runner pod env by the
-    # arc-runner-set chart (apps/arc-runner-set in the argocd repo) — it is NOT a
-    # GitHub Actions secret, so it is referenced as a plain shell variable here.
-    - name: Update ArgoCD manifest
-      run: |
-        git clone https://x-access-token:${ARGOCD_REPO_TOKEN}@github.com/daudt/argocd.git /tmp/argocd
-        cd /tmp/argocd
-        sed -i "s|mhr-gallery:.*|mhr-gallery:${GITHUB_SHA}|" apps/mhr-gallery/deployment.yaml
-        git config user.name "github-actions"
-        git config user.email "actions@github.com"
-        git add apps/mhr-gallery/deployment.yaml
-        git diff --cached --quiet || git commit -m "chore: update mhr-gallery image to ${GITHUB_SHA::7}"
-        git push
