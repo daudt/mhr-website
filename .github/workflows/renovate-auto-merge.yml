@@ -18,6 +18,7 @@ jobs:
   auto-merge:
     if: >
       github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
       startsWith(github.event.workflow_run.head_branch, 'renovate/')
     runs-on: ubuntu-latest
     permissions:
@@ -49,6 +50,8 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           CHECKS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
+          # Renovate (self-hosted) opens its PRs as the repo owner, from branches in this repo.
+          RENOVATE_AUTHOR: ${{ github.repository_owner }}
           BRANCH: ${{ github.event.workflow_run.head_branch }}
         run: |
           PR_NUMBER=$(gh pr list --repo "$REPO" --head "$BRANCH" --state open --json number --jq '.[0].number')
@@ -57,12 +60,20 @@ jobs:
             exit 0
           fi
 
-          PR=$(gh pr view "$PR_NUMBER" --repo "$REPO" --json labels,body)
-          if echo "$PR" | jq -e '.labels[].name | select(. == "do-not-auto-merge")' >/dev/null; then
+          PR=$(gh pr view "$PR_NUMBER" --repo "$REPO" --json labels,body,author,isCrossRepository)
+          # A fork PR can use a renovate/ branch name and copy Renovate's description text.
+          # Only merge PRs whose branch lives in this repo (needs write access) and that
+          # Renovate's account opened.
+          if [ "$(printf '%s\n' "$PR" | jq -r '.isCrossRepository')" != "false" ] || \
+             [ "$(printf '%s\n' "$PR" | jq -r '.author.login')" != "$RENOVATE_AUTHOR" ]; then
+            echo "PR #$PR_NUMBER is not a Renovate PR from this repo — skipping"
+            exit 0
+          fi
+          if printf '%s\n' "$PR" | jq -e '.labels[].name | select(. == "do-not-auto-merge")' >/dev/null; then
             echo "PR #$PR_NUMBER has the do-not-auto-merge label — skipping"
             exit 0
           fi
-          if ! echo "$PR" | jq -r '.body' | grep -q '\*\*Automerge\*\*: Enabled'; then
+          if ! printf '%s\n' "$PR" | jq -r '.body' | grep -q '\*\*Automerge\*\*: Enabled'; then
             echo "Renovate has automerge disabled for PR #$PR_NUMBER (e.g. a major) — leaving it for a human"
             exit 0
           fi
@@ -74,9 +85,9 @@ jobs:
             echo "Could not read the checks of PR #$PR_NUMBER — not merging"
             exit 1
           fi
-          echo "$CHECKS" | jq -r '.[] | "\(.bucket)\t\(.name)"'
-          PENDING=$(echo "$CHECKS" | jq '[.[] | select(.bucket == "pending")] | length')
-          FAILING=$(echo "$CHECKS" | jq '[.[] | select(.bucket == "fail" or .bucket == "cancel")] | length')
+          printf '%s\n' "$CHECKS" | jq -r '.[] | "\(.bucket)\t\(.name)"'
+          PENDING=$(printf '%s\n' "$CHECKS" | jq '[.[] | select(.bucket == "pending")] | length')
+          FAILING=$(printf '%s\n' "$CHECKS" | jq '[.[] | select(.bucket == "fail" or .bucket == "cancel")] | length')
           if [ "$FAILING" -gt 0 ]; then echo "Checks failing — not merging"; exit 0; fi
           if [ "$PENDING" -gt 0 ]; then echo "Checks still pending — a later run will merge"; exit 0; fi
 
