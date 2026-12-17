@@ -1,0 +1,93 @@
+name: Renovate Auto-Merge
+
+# Merges a Renovate PR as soon as every check on it has passed, instead of waiting for
+# Renovate's next 4-hourly run (which merges at most one PR per repo per run). Private repos
+# on the free plan have no branch protection, so GitHub's native auto-merge is unavailable.
+#
+# Renovate stays in charge of WHAT may auto-merge: this only merges PRs whose description says
+# "Automerge: Enabled", i.e. what renovate.json (plus the global config in
+# daudt/argocd apps/renovate/values.yaml) allows. Majors and anything else disabled by config
+# keep "Automerge: Disabled" and are left for a human. A "do-not-auto-merge" label also blocks.
+
+on:
+  workflow_run:
+    workflows: ["Claude Code Review", "MHR Gallery Docker Build", "Tests"]
+    types: [completed]
+
+jobs:
+  auto-merge:
+    if: >
+      github.event.workflow_run.conclusion == 'success' &&
+      startsWith(github.event.workflow_run.head_branch, 'renovate/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+      checks: read
+      # renovate/stability-days is a commit status; gh pr checks fails without this.
+      statuses: read
+    env:
+      HAS_APP: ${{ secrets.CLAUDE_APP_ID != '' && secrets.CLAUDE_APP_PRIVATE_KEY != '' }}
+      # Workflows to start with workflow_dispatch after merging with GITHUB_TOKEN (see below).
+      DISPATCH_AFTER_MERGE: ""
+
+    steps:
+      # Merge with the Claude GitHub App token when the repo has it: GitHub does not start
+      # workflow runs for pushes made with GITHUB_TOKEN, so a GITHUB_TOKEN merge would land on
+      # main without running the push-triggered workflows (image builds, deploys).
+      - name: Generate GitHub App token
+        id: app-token
+        if: env.HAS_APP == 'true'
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CLAUDE_APP_ID }}
+          private-key: ${{ secrets.CLAUDE_APP_PRIVATE_KEY }}
+
+      - name: Check and merge
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
+          CHECKS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          PR_NUMBER=$(gh pr list --repo "$REPO" --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -z "$PR_NUMBER" ]; then
+            echo "No open PR for $BRANCH"
+            exit 0
+          fi
+
+          PR=$(gh pr view "$PR_NUMBER" --repo "$REPO" --json labels,body)
+          if echo "$PR" | jq -e '.labels[].name | select(. == "do-not-auto-merge")' >/dev/null; then
+            echo "PR #$PR_NUMBER has the do-not-auto-merge label — skipping"
+            exit 0
+          fi
+          if ! echo "$PR" | jq -r '.body' | grep -q '\*\*Automerge\*\*: Enabled'; then
+            echo "Renovate has automerge disabled for PR #$PR_NUMBER (e.g. a major) — leaving it for a human"
+            exit 0
+          fi
+
+          # gh exits 8 while checks are pending and 1 when one failed, but still prints
+          # the list. An empty list means the query itself failed: stop, never merge.
+          CHECKS=$(GH_TOKEN="$CHECKS_TOKEN" gh pr checks "$PR_NUMBER" --repo "$REPO" --json name,state,bucket) || true
+          if [ -z "$CHECKS" ] || [ "$CHECKS" = "[]" ]; then
+            echo "Could not read the checks of PR #$PR_NUMBER — not merging"
+            exit 1
+          fi
+          echo "$CHECKS" | jq -r '.[] | "\(.bucket)\t\(.name)"'
+          PENDING=$(echo "$CHECKS" | jq '[.[] | select(.bucket == "pending")] | length')
+          FAILING=$(echo "$CHECKS" | jq '[.[] | select(.bucket == "fail" or .bucket == "cancel")] | length')
+          if [ "$FAILING" -gt 0 ]; then echo "Checks failing — not merging"; exit 0; fi
+          if [ "$PENDING" -gt 0 ]; then echo "Checks still pending — a later run will merge"; exit 0; fi
+
+          echo "All checks passed — merging PR #$PR_NUMBER"
+          gh pr merge "$PR_NUMBER" --repo "$REPO" --squash --delete-branch
+
+          # Without the app token the merge did not trigger push workflows; start the
+          # deploy-type ones explicitly (workflow_dispatch is allowed with GITHUB_TOKEN).
+          if [ "$HAS_APP" != "true" ] && [ -n "$DISPATCH_AFTER_MERGE" ]; then
+            for wf in $DISPATCH_AFTER_MERGE; do
+              echo "Dispatching $wf on the default branch"
+              GH_TOKEN="$CHECKS_TOKEN" gh workflow run "$wf" --repo "$REPO"
+            done
+          fi
