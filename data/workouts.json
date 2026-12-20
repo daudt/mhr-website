@@ -1,41 +1,41 @@
 [
   {
-    "date": "2026-12-15",
+    "date": "2026-12-22",
     "time": "5:20 AM",
     "location": {
-      "name": "Erie Middle School",
-      "address": "Erie Middle School",
-      "map_link": "https://maps.app.goo.gl/Bw6xQq9uDV5qBn5v7?g_st=ic"
+      "name": "EMS",
+      "address": "EMS",
+      "map_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic"
     },
-    "location_link": "https://maps.app.goo.gl/Bw6xQq9uDV5qBn5v7?g_st=ic",
-    "description": "2-mile easy warmup plus drills and strides; 5 x 3 minutes at 90\u201395% of max heart rate (or mile pace) with 2\u20133 minutes recovery between intervals; 1/2-mile easy cooldown.",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Erie+Middle+School&dates=20261215T122000Z%2F20261215T132000Z&details=2-mile+easy+warmup+plus+drills+and+strides%3B+5+x+3+minutes+at+90%E2%80%9395%25+of+max+heart+rate+%28or+mile+pace%29+with+2%E2%80%933+minutes+recovery+between+intervals%3B+1%2F2-mile+easy+cooldown.&location=Erie+Middle+School",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjE1VDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIxM1QyMDU1NDNaDQpEVFNUQVJUOjIwMjYxMjE1VDEyMjAwMFoNCkRURU5EOjIwMjYxMjE1VDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IEVyaWUgTWlkZGxlIFNjaG9vbA0KREVTQ1JJUFRJT046Mi1taWxlIGVhc3kgd2FybXVwIHBsdXMgZHJpbGxzIGFuZCBzdHJpZGVzXDsgNSB4IDMgbWludXRlcyBhdCA5MOKAkzk1JSBvZiBtYXggaGVhcnQgcmF0ZSAob3IgbWlsZSBwYWNlKSB3aXRoIDLigJMzIG1pbnV0ZXMgcmVjb3ZlcnkgYmV0d2VlbiBpbnRlcnZhbHNcOyAxLzItbWlsZSBlYXN5IGNvb2xkb3duLg0KTE9DQVRJT046RXJpZSBNaWRkbGUgU2Nob29sDQpTVEFUVVM6Q09ORklSTUVEDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFS"
+    "location_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic",
+    "description": "Warm-up, drills, and strides. 4 x 4 minutes at 90\u201395% of max heart rate, with a 90\u2013120 second recovery between intervals.",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+EMS&dates=20261222T122000Z%2F20261222T132000Z&details=Warm-up%2C+drills%2C+and+strides.+4+x+4+minutes+at+90%E2%80%9395%25+of+max+heart+rate%2C+with+a+90%E2%80%93120+second+recovery+between+intervals.&location=EMS",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjIyVDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIyMFQxNzA5NTVaDQpEVFNUQVJUOjIwMjYxMjIyVDEyMjAwMFoNCkRURU5EOjIwMjYxMjIyVDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IEVNUw0KREVTQ1JJUFRJT046V2FybS11cFwsIGRyaWxsc1wsIGFuZCBzdHJpZGVzLiA0IHggNCBtaW51dGVzIGF0IDkw4oCTOTUlIG9mIG1heCBoZWFydCByYXRlXCwgd2l0aCBhIDkw4oCTMTIwIHNlY29uZCByZWNvdmVyeSBiZXR3ZWVuIGludGVydmFscy4NCkxPQ0FUSU9OOkVNUw0KU1RBVFVTOkNPTkZJUk1FRA0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg=="
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "time": "5:20 AM",
     "location": {
-      "name": "Lehigh Park",
-      "address": "Lehigh Park",
-      "map_link": "https://maps.app.goo.gl/nVRyDJMXAARZESyU9?g_st=ic"
+      "name": "Calvary Bible Church",
+      "address": "Calvary Bible Church",
+      "map_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic"
     },
-    "location_link": "https://maps.app.goo.gl/nVRyDJMXAARZESyU9?g_st=ic",
-    "description": "Warmup plus drills and strides; 4\u20136 x 800m/200m at 10k/5k pace with 90\u2013120 seconds recovery; 4 x 100m at slightly faster than mile pace with 60\u201390 seconds recovery.",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Lehigh+Park&dates=20261217T122000Z%2F20261217T132000Z&details=Warmup+plus+drills+and+strides%3B+4%E2%80%936+x+800m%2F200m+at+10k%2F5k+pace+with+90%E2%80%93120+seconds+recovery%3B+4+x+100m+at+slightly+faster+than+mile+pace+with+60%E2%80%9390+seconds+recovery.&location=Lehigh+Park",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjE3VDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIxM1QyMDU1NDNaDQpEVFNUQVJUOjIwMjYxMjE3VDEyMjAwMFoNCkRURU5EOjIwMjYxMjE3VDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IExlaGlnaCBQYXJrDQpERVNDUklQVElPTjpXYXJtdXAgcGx1cyBkcmlsbHMgYW5kIHN0cmlkZXNcOyA04oCTNiB4IDgwMG0vMjAwbSBhdCAxMGsvNWsgcGFjZSB3aXRoIDkw4oCTMTIwIHNlY29uZHMgcmVjb3ZlcnlcOyA0IHggMTAwbSBhdCBzbGlnaHRseSBmYXN0ZXIgdGhhbiBtaWxlIHBhY2Ugd2l0aCA2MOKAkzkwIHNlY29uZHMgcmVjb3ZlcnkuDQpMT0NBVElPTjpMZWhpZ2ggUGFyaw0KU1RBVFVTOkNPTkZJUk1FRA0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg=="
+    "location_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic",
+    "description": "Warm-up, drills, and strides. 3\u20134 mile threshold run (10k pace + 10 seconds to half-marathon pace).",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Calvary+Bible+Church&dates=20261224T122000Z%2F20261224T132000Z&details=Warm-up%2C+drills%2C+and+strides.+3%E2%80%934+mile+threshold+run+%2810k+pace+%2B+10+seconds+to+half-marathon+pace%29.&location=Calvary+Bible+Church",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjI0VDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIyMFQxNzA5NTVaDQpEVFNUQVJUOjIwMjYxMjI0VDEyMjAwMFoNCkRURU5EOjIwMjYxMjI0VDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IENhbHZhcnkgQmlibGUgQ2h1cmNoDQpERVNDUklQVElPTjpXYXJtLXVwXCwgZHJpbGxzXCwgYW5kIHN0cmlkZXMuIDPigJM0IG1pbGUgdGhyZXNob2xkIHJ1biAoMTBrIHBhY2UgKyAxMCBzZWNvbmRzIHRvIGhhbGYtbWFyYXRob24gcGFjZSkuDQpMT0NBVElPTjpDYWx2YXJ5IEJpYmxlIENodXJjaA0KU1RBVFVTOkNPTkZJUk1FRA0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg=="
   },
   {
-    "date": "2026-12-19",
+    "date": "2026-12-26",
     "time": "7:00 AM",
     "location": {
-      "name": "Rock Creek Public Trailhead",
-      "address": "Rock Creek Public Trailhead",
-      "map_link": "https://maps.app.goo.gl/5gPbhUk7xYoqctMY8?g_st=ic"
+      "name": "St. Vrain Greenway parking",
+      "address": "St. Vrain Greenway parking",
+      "map_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic"
     },
-    "location_link": "https://maps.app.goo.gl/5gPbhUk7xYoqctMY8?g_st=ic",
-    "description": "Group social run. All levels and abilities are welcome\u2014the more the merrier!",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Rock+Creek+Public+Trailhead&dates=20261219T140000Z%2F20261219T150000Z&details=Group+social+run.+All+levels+and+abilities+are+welcome%E2%80%94the+more+the+merrier%21&location=Rock+Creek+Public+Trailhead",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjE5VDE0MDAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIxM1QyMDU1NDNaDQpEVFNUQVJUOjIwMjYxMjE5VDE0MDAwMFoNCkRURU5EOjIwMjYxMjE5VDE1MDAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IFJvY2sgQ3JlZWsgUHVibGljIFRyYWlsaGVhZA0KREVTQ1JJUFRJT046R3JvdXAgc29jaWFsIHJ1bi4gQWxsIGxldmVscyBhbmQgYWJpbGl0aWVzIGFyZSB3ZWxjb21l4oCUdGhlIG1vcmUgdGhlIG1lcnJpZXIhDQpMT0NBVElPTjpSb2NrIENyZWVrIFB1YmxpYyBUcmFpbGhlYWQNClNUQVRVUzpDT05GSVJNRUQNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
+    "location_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic",
+    "description": "Social run open to all levels.",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+St.+Vrain+Greenway+parking&dates=20261226T140000Z%2F20261226T150000Z&details=Social+run+open+to+all+levels.&location=St.+Vrain+Greenway+parking",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjI2VDE0MDAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIyMFQxNzA5NTVaDQpEVFNUQVJUOjIwMjYxMjI2VDE0MDAwMFoNCkRURU5EOjIwMjYxMjI2VDE1MDAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IFN0LiBWcmFpbiBHcmVlbndheSBwYXJraW5nDQpERVNDUklQVElPTjpTb2NpYWwgcnVuIG9wZW4gdG8gYWxsIGxldmVscy4NCkxPQ0FUSU9OOlN0LiBWcmFpbiBHcmVlbndheSBwYXJraW5nDQpTVEFUVVM6Q09ORklSTUVEDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFS"
   }
 ]
