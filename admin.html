@@ -1196,6 +1196,29 @@
 
     // ── Workout Cards ─────────────────────────────────────────
 
+    // Card -> the practice's { date, time, location } on the website. Sent as
+    // "replaces" when saving, so an edited practice doesn't appear twice.
+    const savedVersions = new WeakMap();
+    // Collected workout -> the card it came from
+    const cardOf = new WeakMap();
+
+    function markWorkoutsSaved(workouts) {
+        workouts.forEach(w => savedVersions.set(cardOf.get(w), {
+            date: w.date,
+            time: w.time,
+            location: locations[w.location_name]?.name || w.location_name || 'TBD',
+        }));
+        saveDraft();
+    }
+
+    function selectCustomTime(timeSelect, time) {
+        const opt = document.createElement('option');
+        opt.value = time;
+        opt.textContent = time;
+        opt.selected = true;
+        timeSelect.insertBefore(opt, timeSelect.lastElementChild);
+    }
+
     function addWorkoutCard(data = null) {
         workoutCounter++;
         const id = workoutCounter;
@@ -1260,16 +1283,11 @@
         `;
 
         container.insertBefore(card, coachSection);
+        if (data && data.replaces) savedVersions.set(card, data.replaces);
 
         // If data has a custom time, handle it
         if (data && data.time && !['5:20 AM','5:30 AM','6:00 AM','6:30 AM','7:00 AM','7:30 AM'].includes(data.time)) {
-            const timeSelect = document.getElementById(`time-${id}`);
-            // Add as custom option
-            const opt = document.createElement('option');
-            opt.value = data.time;
-            opt.textContent = data.time;
-            opt.selected = true;
-            timeSelect.insertBefore(opt, timeSelect.lastElementChild);
+            selectCustomTime(document.getElementById(`time-${id}`), data.time);
         }
 
         // If location_name doesn't match any dropdown key, treat as custom
@@ -1397,7 +1415,10 @@
             const date = document.getElementById(`date-${id}`)?.value || '';
             const timeSelect = document.getElementById(`time-${id}`);
             let time = timeSelect?.value || '';
-            if (time === 'custom') time = prompt('Enter custom time (e.g. 8:00 AM):') || '6:00 AM';
+            if (time === 'custom') {
+                time = prompt('Enter custom time (e.g. 8:00 AM):') || '6:00 AM';
+                selectCustomTime(timeSelect, time); // so it isn't asked for again
+            }
             const locationSelect = document.getElementById(`location-${id}`);
             let locationName = locationSelect?.value || '';
             if (locationName === 'custom') {
@@ -1407,18 +1428,25 @@
 
             // Only include workouts that have at least a date and description
             if (date && description.trim()) {
-                workouts.push({
-                    date,
-                    time,
-                    location_name: locationName,
-                    description,
-                });
+                const workout = { date, time, location_name: locationName, description };
+                if (savedVersions.has(card)) workout.replaces = savedVersions.get(card);
+                cardOf.set(workout, card);
+                workouts.push(workout);
             }
         });
         return workouts;
     }
 
     function applyWorkoutUpdates(workouts) {
+        // Which card each update is for: the one at the same date and time, or
+        // the only one that day.
+        const current = collectWorkouts();
+        const findCurrent = w => {
+            const sameDay = list => list.filter(other => other.date === w.date);
+            return sameDay(current).find(other => other.time === w.time)
+                || (sameDay(current).length === 1 && sameDay(workouts).length === 1 ? sameDay(current)[0] : null);
+        };
+
         // Clear existing cards and rebuild from AI data
         const existingCards = document.querySelectorAll('.workout-card');
         existingCards.forEach(c => c.remove());
@@ -1430,6 +1458,7 @@
                 time: w.time || '',
                 location_name: w.location_name || '',
                 description: w.description || '',
+                replaces: findCurrent(w)?.replaces,
             });
         });
     }
@@ -1448,6 +1477,7 @@
                 method: 'POST',
                 body: JSON.stringify({ workouts }),
             });
+            markWorkoutsSaved(workouts);
             showToast(`Saved ${res.workouts_count} workouts to website`, 'success');
         } catch (e) {
             showToast(`Error: ${e.message}`, 'error');
@@ -1473,6 +1503,7 @@
                     time: w.time,
                     location: w.location,
                     description: w.description,
+                    replaces: { date: w.date, time: w.time, location: w.location?.name || '' },
                 });
                 if (w.cancelled) markCardCancelled(cardId);
             });
@@ -1834,6 +1865,7 @@
                     method: 'POST',
                     body: JSON.stringify({ workouts }),
                 });
+                markWorkoutsSaved(workouts);
             }
         } catch (e) {
             status.textContent = `Failed to save workouts: ${e.message}`;
