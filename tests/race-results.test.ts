@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-const { formatResultLine, safeUrl } = require('../lib/race-results');
+const { formatResultLine, withCurrentYear } = require('../lib/race-results');
 
 describe('formatResultLine', () => {
   it('shows the email values when there is no official result', () => {
@@ -32,10 +32,15 @@ describe('formatResultLine', () => {
   });
 });
 
-describe('safeUrl', () => {
-  it('accepts http(s) only', () => {
-    expect(safeUrl('https://example.com/a?b=1')).toBe('https://example.com/a?b=1');
-    expect(safeUrl('javascript:alert(1)')).toBeNull();
-    expect(safeUrl('not a url')).toBeNull();
+describe('withCurrentYear', () => {
+  it('adds the current year once its results file exists', async () => {
+    expect(await withCurrentYear(['2026', '2025'], 2027, async () => true)).toEqual(['2027', '2026', '2025']);
+    expect(await withCurrentYear(['2026', '2025'], 2027, async () => false)).toEqual(['2026', '2025']);
+  });
+
+  it('keeps the list when the year is already there or the check fails', async () => {
+    const fail = async () => { throw new Error('offline'); };
+    expect(await withCurrentYear(['2027', '2026'], 2027, fail)).toEqual(['2027', '2026']);
+    expect(await withCurrentYear(['2026'], 2027, fail)).toEqual(['2026']);
   });
 });

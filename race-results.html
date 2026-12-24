@@ -202,6 +202,7 @@
     </footer>
 
     <script src="main.js"></script>
+    <script src="lib/html.js"></script>
     <script src="lib/race-results.js"></script>
     <script>
         // Initialize the race results page
@@ -216,7 +217,8 @@
                     return;
                 }
 
-                const years = await response.json();
+                const years = await withCurrentYear(await response.json(), new Date().getFullYear(),
+                    async year => (await fetch(`data/race-results/${year}.json`, { method: 'HEAD' })).ok);
 
                 // Generate tabs
                 generateTabs(years);
@@ -312,7 +314,7 @@
                     const raceDate = new Date(year, month - 1, day); // month is 0-indexed
                     const dateStr = raceDate.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
 
-                    html += `<p><strong>${race.event_name} – ${dateStr}</strong>`;
+                    html += `<p><strong>${escapeHtml(race.event_name)} – ${dateStr}</strong>`;
 
                     race.results.forEach((result, index) => {
                         if (index > 0) html += '<br>';
