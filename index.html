@@ -264,6 +264,8 @@
     </footer>
 
     <script src="main.js"></script>
+    <script src="lib/html.js"></script>
+    <script src="lib/workouts.js"></script>
     <script>
         // Load workouts on page load
         loadUpcomingEvents();
@@ -292,58 +294,7 @@
                 let html = '<div class="workouts-list">';
 
                 workouts.forEach(workout => {
-                    // Parse date as local time (not UTC) to avoid timezone shift issues
-                    const [year, month, day] = workout.date.split('-').map(Number);
-                    const workoutDate = new Date(year, month - 1, day); // month is 0-indexed
-                    const dateStr = workoutDate.toLocaleDateString('en-US', {
-                        weekday: 'long',
-                        year: 'numeric',
-                        month: 'long',
-                        day: 'numeric'
-                    });
-
-                    const isCancelled = workout.cancelled === true;
-                    html += `<div class="workout-item${isCancelled ? ' workout-cancelled' : ''}">`;
-
-                    if (isCancelled) {
-                        const reason = workout.cancellation_reason || 'Practice cancelled';
-                        html += `<div class="cancelled-banner"><i class="fas fa-ban"></i> ${reason}</div>`;
-                    }
-
-                    html += `<h3>${dateStr} – ${workout.time}</h3>`;
-
-                    if (workout.location && workout.location.name) {
-                        html += `<p><strong>Location:</strong> `;
-                        if (workout.location.map_link) {
-                            html += `<a href="${workout.location.map_link}" target="_blank">${workout.location.name}</a>`;
-                        } else {
-                            html += workout.location.name;
-                        }
-                        if (workout.location.address) {
-                            html += `<br><span class="location-address">${workout.location.address}</span>`;
-                        }
-                        html += '</p>';
-                    }
-
-                    if (workout.description) {
-                        html += `<p>${workout.description}</p>`;
-                    }
-
-                    // Add calendar links if available (skip for cancelled workouts)
-                    if (!isCancelled && (workout.google_calendar_link || workout.apple_calendar_link)) {
-                        html += '<p class="calendar-links"><i class="fas fa-calendar-plus"></i> Add to calendar: ';
-                        const links = [];
-                        if (workout.google_calendar_link) {
-                            links.push(`<a href="${workout.google_calendar_link}" target="_blank" title="Add to Google Calendar">Google</a>`);
-                        }
-                        if (workout.apple_calendar_link) {
-                            links.push(`<a href="${workout.apple_calendar_link}" download="workout.ics" title="Add to Apple Calendar / Outlook">Apple/Outlook</a>`);
-                        }
-                        html += links.join(' | ');
-                        html += '</p>';
-                    }
-
-                    html += '</div>';
+                    html += formatWorkout(workout);
                 });
 
                 html += '</div>';

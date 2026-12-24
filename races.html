@@ -200,6 +200,7 @@
     </div>
 
     <script src="main.js"></script>
+    <script src="lib/html.js"></script>
     <script src="lib/google-calendar-link.js"></script>
     <script>
         let allRaces = [];
@@ -279,52 +280,48 @@
                 html += `<span class="race-day">${day}</span>`;
                 html += '</div>';
                 html += '<div class="race-details">';
-                html += `<h3>${race.name} ${distanceBadge}</h3>`;
+                html += `<h3>${escapeHtml(race.name)} ${distanceBadge}</h3>`;
                 html += `<p class="race-datetime"><i class="far fa-calendar"></i> ${dateStr}`;
                 if (race.time) {
-                    html += ` <i class="far fa-clock"></i> ${race.time}`;
+                    html += ` <i class="far fa-clock"></i> ${escapeHtml(race.time)}`;
                 }
                 html += '</p>';
 
                 if (race.location && race.location.name) {
                     html += '<p class="race-location"><i class="fas fa-map-marker-alt"></i> ';
-                    if (race.location.map_link) {
-                        html += `<a href="${race.location.map_link}" target="_blank">${race.location.name}</a>`;
-                    } else {
-                        html += race.location.name;
-                    }
+                    html += linkHtml(race.location.map_link, escapeHtml(race.location.name));
                     if (race.location.address && race.location.address !== race.location.name) {
-                        html += ` - ${race.location.address}`;
+                        html += ` - ${escapeHtml(race.location.address)}`;
                     }
                     html += '</p>';
                 }
 
                 if (race.description) {
-                    html += `<p class="race-description">${race.description}</p>`;
+                    html += `<p class="race-description">${escapeHtml(race.description)}</p>`;
                 }
 
                 html += '<div class="race-actions">';
 
                 // Registration link
-                if (race.registration_url) {
-                    html += `<a href="${race.registration_url}" target="_blank" class="race-action-btn register-btn"><i class="fas fa-user-plus"></i> Register</a>`;
+                if (safeUrl(race.registration_url)) {
+                    html += linkHtml(race.registration_url, '<i class="fas fa-user-plus"></i> Register', 'class="race-action-btn register-btn"');
                 }
 
                 // Website link
-                if (race.website_url) {
-                    html += `<a href="${race.website_url}" target="_blank" class="race-action-btn website-btn"><i class="fas fa-external-link-alt"></i> Website</a>`;
+                if (safeUrl(race.website_url)) {
+                    html += linkHtml(race.website_url, '<i class="fas fa-external-link-alt"></i> Website', 'class="race-action-btn website-btn"');
                 }
 
                 // Calendar links
                 html += '<div class="race-calendar-links">';
                 html += '<span class="add-to-cal-label"><i class="fas fa-calendar-plus"></i> Add to:</span>';
-                if (race.google_calendar_link) {
-                    html += `<a href="${race.google_calendar_link}" target="_blank" title="Add to Google Calendar">Google</a>`;
+                if (safeUrl(race.google_calendar_link)) {
+                    html += linkHtml(race.google_calendar_link, 'Google', 'title="Add to Google Calendar"');
                 }
                 if (race.ics_data) {
                     // Use encodeURIComponent to handle non-ASCII characters before base64 encoding
                     const base64Ics = btoa(unescape(encodeURIComponent(race.ics_data)));
-                    html += `<a href="data:text/calendar;base64,${base64Ics}" download="${race.id}.ics" title="Add to Apple Calendar / Outlook">Apple/Outlook</a>`;
+                    html += `<a href="data:text/calendar;base64,${base64Ics}" download="${escapeHtml(race.id)}.ics" title="Add to Apple Calendar / Outlook">Apple/Outlook</a>`;
                 }
                 html += '</div>';
 
@@ -370,7 +367,7 @@
                 badgeText = 'Multi';
             }
 
-            return `<span class="distance-badge ${badgeClass}">${badgeText}</span>`;
+            return `<span class="distance-badge ${badgeClass}">${escapeHtml(badgeText)}</span>`;
         }
 
 
@@ -405,25 +402,25 @@
                 // Simplified race item for modal
                 html += '<div class="race-item" style="flex-direction: column; gap: 0.5rem; border-left: 4px solid var(--secondary-color); padding: 1rem; margin-bottom: 1rem; background: var(--light-gray); border-radius: 4px;">';
                 html += `<div class="race-details">`;
-                html += `<h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">${race.name} ${distanceBadge}</h3>`;
+                html += `<h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">${escapeHtml(race.name)} ${distanceBadge}</h3>`;
 
                 // Time
                 if (race.time) {
-                    html += `<p class="race-datetime"><i class="far fa-clock"></i> ${race.time}</p>`;
+                    html += `<p class="race-datetime"><i class="far fa-clock"></i> ${escapeHtml(race.time)}</p>`;
                 }
 
                 // Location
                 if (race.location && race.location.name) {
-                    html += `<p class="race-location"><i class="fas fa-map-marker-alt"></i> ${race.location.name}</p>`;
+                    html += `<p class="race-location"><i class="fas fa-map-marker-alt"></i> ${escapeHtml(race.location.name)}</p>`;
                 }
 
                 // Links
                 html += '<div class="race-actions" style="margin-top: 0.5rem;">';
-                if (race.website_url) {
-                    html += `<a href="${race.website_url}" target="_blank" class="race-action-btn website-btn" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;">Website</a>`;
+                if (safeUrl(race.website_url)) {
+                    html += linkHtml(race.website_url, 'Website', 'class="race-action-btn website-btn" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;"');
                 }
-                if (race.registration_url) {
-                    html += `<a href="${race.registration_url}" target="_blank" class="race-action-btn register-btn" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;">Register</a>`;
+                if (safeUrl(race.registration_url)) {
+                    html += linkHtml(race.registration_url, 'Register', 'class="race-action-btn register-btn" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;"');
                 }
                 html += '</div>';
 
@@ -480,7 +477,9 @@
                     }
 
                     displayRaces.forEach(race => {
-                        html += `<a href="${race.website_url || race.registration_url || '#'}" target="_blank" class="calendar-race-item" title="${race.name}">${race.name}</a>`;
+                        const url = safeUrl(race.website_url) || safeUrl(race.registration_url) || '#';
+                        const name = escapeHtml(race.name);
+                        html += `<a href="${escapeHtml(url)}" target="_blank" rel="noopener" class="calendar-race-item" title="${name}">${name}</a>`;
                     });
 
                     // Show "+ X more" button if needed
