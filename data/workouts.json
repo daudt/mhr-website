@@ -1,31 +1,12 @@
 [
   {
-    "date": "2026-12-22",
-    "time": "5:20 AM",
-    "location": {
-      "name": "EMS",
-      "address": "EMS",
-      "map_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic"
-    },
-    "location_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic",
-    "description": "Warm-up, drills, and strides; 4 x 4 minutes at 90\u201395% of max heart rate, with a 90\u2013120 second recovery between intervals",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+EMS&dates=20261222T122000Z%2F20261222T132000Z&details=Warm-up%2C+drills%2C+and+strides%3B+4+x+4+minutes+at+90%E2%80%9395%25+of+max+heart+rate%2C+with+a+90%E2%80%93120+second+recovery+between+intervals&location=EMS",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjIyVDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIyMFQxNzExMDdaDQpEVFNUQVJUOjIwMjYxMjIyVDEyMjAwMFoNCkRURU5EOjIwMjYxMjIyVDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IEVNUw0KREVTQ1JJUFRJT046V2FybS11cFwsIGRyaWxsc1wsIGFuZCBzdHJpZGVzXDsgNCB4IDQgbWludXRlcyBhdCA5MOKAkzk1JSBvZiBtYXggaGVhcnQgcmF0ZVwsIHdpdGggYSA5MOKAkzEyMCBzZWNvbmQgcmVjb3ZlcnkgYmV0d2VlbiBpbnRlcnZhbHMNCkxPQ0FUSU9OOkVNUw0KU1RBVFVTOkNPTkZJUk1FRA0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg=="
-  },
-  {
-    "date": "2026-12-24",
-    "time": "5:20 AM",
-    "location": {
-      "name": "Calvary Bible Church",
-      "address": "Calvary Bible Church",
-      "map_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic"
-    },
-    "location_link": "https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic",
-    "description": "Warm-up, drills, and strides; 3\u20134 mile threshold run (10k pace + 10 seconds to half-marathon pace)",
-    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+Calvary+Bible+Church&dates=20261224T122000Z%2F20261224T132000Z&details=Warm-up%2C+drills%2C+and+strides%3B+3%E2%80%934+mile+threshold+run+%2810k+pace+%2B+10+seconds+to+half-marathon+pace%29&location=Calvary+Bible+Church",
-    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjI0VDEyMjAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIyMFQxNzExMDdaDQpEVFNUQVJUOjIwMjYxMjI0VDEyMjAwMFoNCkRURU5EOjIwMjYxMjI0VDEzMjAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IENhbHZhcnkgQmlibGUgQ2h1cmNoDQpERVNDUklQVElPTjpXYXJtLXVwXCwgZHJpbGxzXCwgYW5kIHN0cmlkZXNcOyAz4oCTNCBtaWxlIHRocmVzaG9sZCBydW4gKDEwayBwYWNlICsgMTAgc2Vjb25kcyB0byBoYWxmLW1hcmF0aG9uIHBhY2UpDQpMT0NBVElPTjpDYWx2YXJ5IEJpYmxlIENodXJjaA0KU1RBVFVTOkNPTkZJUk1FRA0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg==",
-    "cancelled": true,
-    "cancellation_reason": "Practice cancelled due to cold weather"
+    "date": "2026-12-26",
+    "time": "7:00 AM",
+    "location": null,
+    "location_link": "https://maps.app.goo.gl/fvsCftbupY2HxcN58?g_st=ig",
+    "description": "7am social meetup (dropped pin location for this morning's social)",
+    "google_calendar_link": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=MHR+Workout%3A+&dates=20261226T140000Z%2F20261226T150000Z&details=7am+social+meetup+%28dropped+pin+location+for+this+morning%27s+social%29&location=",
+    "apple_calendar_link": "data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL01pbGUgSGlnaCBSdW5uZXJzLy9XZWJzaXRlLy9FTg0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UFVCTElTSA0KQkVHSU46VkVWRU5UDQpVSUQ6bWhyLTIwMjYxMjI2VDE0MDAwMFpAbWlsZWhpZ2hydW5uZXJzLmNvbQ0KRFRTVEFNUDoyMDI2MTIyNlQxMjE4NDlaDQpEVFNUQVJUOjIwMjYxMjI2VDE0MDAwMFoNCkRURU5EOjIwMjYxMjI2VDE1MDAwMFoNClNVTU1BUlk6TUhSIFdvcmtvdXQ6IA0KREVTQ1JJUFRJT046N2FtIHNvY2lhbCBtZWV0dXAgKGRyb3BwZWQgcGluIGxvY2F0aW9uIGZvciB0aGlzIG1vcm5pbmcncyBzb2NpYWwpDQpMT0NBVElPTjoNClNUQVRVUzpDT05GSVJNRUQNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
   },
   {
     "date": "2026-12-26",

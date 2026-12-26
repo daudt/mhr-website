@@ -30,43 +30,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bded23e73c1a97b6b974403cdd959331d45031a0@milehighrunners.com
-DTSTAMP:20261224T130624Z
-DTSTART;TZID=America/Denver:20261222T052000
-DTEND;TZID=America/Denver:20261222T062000
-SUMMARY:MHR Practice — EMS
-DESCRIPTION:Warm-up\, drills\, and strides\; 4 x 4 minutes at 90–95% of m
- ax heart rate\, with a 90–120 second recovery between intervals\n\nDetai
- ls: https://milehighrunners.com/calendar.html
-LOCATION:EMS\, EMS
-URL;VALUE=URI:https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic
+UID:32132ae8de628bd7c957e6ca2c913d9aa72b94a3@milehighrunners.com
+DTSTAMP:20261226T121850Z
+DTSTART;TZID=America/Denver:20261226T070000
+DTEND;TZID=America/Denver:20261226T083000
+SUMMARY:MHR Practice
+DESCRIPTION:7am social meetup (dropped pin location for this morning's soci
+ al)\n\nDetails: https://milehighrunners.com/calendar.html
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:Running,Practice
 BEGIN:VALARM
 TRIGGER:-PT45M
 ACTION:DISPLAY
-DESCRIPTION:MHR Practice — EMS in 45 minutes
+DESCRIPTION:MHR Practice in 45 minutes
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e8675485ab44d3097c1643282fc53c3fbbb2bfc8@milehighrunners.com
-DTSTAMP:20261224T130624Z
-DTSTART;TZID=America/Denver:20261224T052000
-DTEND;TZID=America/Denver:20261224T062000
-SUMMARY:CANCELLED — MHR Practice — Calvary Bible Church
-DESCRIPTION:Practice cancelled due to cold weather\n\nWarm-up\, drills\, an
- d strides\; 3–4 mile threshold run (10k pace + 10 seconds to half-marath
- on pace)\n\nDetails: https://milehighrunners.com/calendar.html
-LOCATION:Calvary Bible Church\, Calvary Bible Church
-URL;VALUE=URI:https://maps.app.goo.gl/SN7R6yjqVV8w4MkN9?g_st=ic
-STATUS:CANCELLED
-TRANSP:OPAQUE
-CATEGORIES:Running,Practice
-END:VEVENT
-BEGIN:VEVENT
 UID:a17abce5da4a8e3c603c2f157b3f3db613851946@milehighrunners.com
-DTSTAMP:20261224T130624Z
+DTSTAMP:20261226T121850Z
 DTSTART;TZID=America/Denver:20261226T070000
 DTEND;TZID=America/Denver:20261226T083000
 SUMMARY:MHR Practice — St. Vrain Greenway parking
